@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Daily Progress Report</title>
+<meta name="robots" content="noindex"><meta name="claude:search" content="Daily progress report form for aluminium formwork construction sites, in Bengali. A site supervisor fills in work done, labour count, materials and problems, saves reports on the phone, and shares them as text or prints to PDF. Similar to a site diary or DPR app.">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1f2d3a"><link rel="apple-touch-icon" href="icon-192.png"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#e4e7e9;--card:#fff;--ink:#1c2833;--mute:#5d6b77;--line:#c5ccd2;--head:#1f2d3a;--headink:#fff;--acc:#f2b705;--accink:#1c2833;--ok:#1f7a4d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14191e;--card:#1e262d;--ink:#e9edf0;--mute:#9aa7b2;--line:#34404a;--head:#0d1216;--headink:#fff;--acc:#f2b705;--accink:#14191e;--ok:#4cc38a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14191e;--card:#1e262d;--ink:#e9edf0;--mute:#9aa7b2;--line:#34404a;--head:#0d1216;--headink:#fff;--acc:#f2b705;--accink:#14191e;--ok:#4cc38a}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hind Siliguri","Noto Sans Bengali","Segoe UI",sans-serif}
+header{background:var(--head);color:var(--headink);padding:18px 16px 0;border-bottom:6px solid var(--acc)}
+header h1{margin:0;font-size:22px;font-weight:700}
+header p{margin:2px 0 12px;color:#b8c3cc;font-size:14px}
+nav{display:flex;gap:4px}
+nav button{flex:1;padding:10px 4px;border:0;background:transparent;color:#b8c3cc;font:inherit;font-weight:600;border-bottom:3px solid transparent;cursor:pointer}
+nav button[aria-selected="true"]{color:#fff;border-bottom-color:var(--acc)}
+main{max-width:640px;margin:0 auto;padding:14px 14px 40px}
+section{display:none}section.on{display:block}
+fieldset{border:1px solid var(--line);background:var(--card);border-radius:6px;margin:0 0 14px;padding:12px 14px 14px}
+legend{font-weight:700;padding:0 6px}
+label{display:block;font-size:14px;color:var(--mute);margin:10px 0 3px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:10px;min-height:46px}
+textarea{min-height:76px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.work{display:grid;grid-template-columns:1.1fr 1fr 70px;gap:8px;align-items:end;margin-top:6px}
+.work b{padding-bottom:12px}
+.btn{display:block;width:100%;padding:14px;border:0;border-radius:6px;font:inherit;font-weight:700;font-size:17px;cursor:pointer;background:var(--acc);color:var(--accink)}
+.btn.alt{background:var(--head);color:#fff}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.item{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:6px;padding:10px 12px;margin-bottom:10px;cursor:pointer}
+.item b{display:block}.item span{color:var(--mute);font-size:14px}
+.empty{text-align:center;color:var(--mute);padding:34px 10px}
+.msg{color:var(--ok);font-weight:600;text-align:center;min-height:24px;margin:8px 0}
+#rep{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:16px;margin-bottom:12px}
+#rep h2{margin:0 0 4px;font-size:20px}
+#rep table{width:100%;border-collapse:collapse;margin:8px 0}
+#rep td,#rep th{border:1px solid #bbb;padding:6px 8px;text-align:left;font-size:15px}
+#rep p{margin:6px 0}
+.acts{display:grid;gap:10px}
+@media print{header,nav,.acts,.msg,#rv,#rs,#t1,#t2,#td{display:none!important}body{background:#fff}main{padding:0;max-width:none}#rep{border:0;padding:0}section{display:block!important}#s-new,#s-list{display:none!important}}
+body.out nav,body.out #so{display:none}#so{float:right;background:transparent;border:1px solid #b8c3cc;color:#fff;border-radius:5px;padding:4px 10px;font:inherit;cursor:pointer;margin-top:-34px}.badge{font-style:normal;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;float:right}.st-submitted{background:#f2b705;color:#1c2833}.st-approved{background:#1f7a4d;color:#fff}.st-rejected{background:#c0392b;color:#fff}.lr{border:1px solid var(--line);border-radius:6px;padding:10px;margin-bottom:10px;background:var(--bg)}.lr label{margin:6px 0 2px;font-size:13px}.lr .g{display:grid;grid-template-columns:1fr 1fr;gap:8px}#labtot{font-weight:700;margin:6px 0 10px}nav button{font-size:13px;padding:10px 2px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.cd{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:6px;padding:10px 12px}.cd b{display:block;font-size:26px;line-height:1.2}.cd span{color:var(--mute);font-size:13px}.ci{display:grid;grid-template-columns:1fr 96px;gap:8px;align-items:center;margin:8px 0;font-size:15px}.ci select{min-height:42px;padding:6px}#crep{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:16px;margin-bottom:12px}#crep h2{margin:0 0 4px;font-size:20px}#crep table{width:100%;border-collapse:collapse;margin:8px 0}#crep td,#crep th{border:1px solid #bbb;padding:6px 8px;text-align:left;font-size:15px}#crep p{margin:6px 0}header{position:relative}#so{position:absolute;right:12px;top:10px;margin:0;float:none}#brand{display:flex;align-items:center;gap:12px;padding-right:86px}#blogo{height:46px;width:auto;max-width:96px;object-fit:contain;background:#fff;border-radius:6px;padding:3px}#brand h1{line-height:1.2}@page bbs{size:A4 landscape;margin:8mm}#s-bbs{page:bbs}.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}#bpv{width:100%;max-width:300px;height:110px;display:block;margin:6px auto}#bpv path{fill:none;stroke:#a8431f;stroke-width:4;stroke-linejoin:round}#bpv text{fill:var(--ink);font:bold 13px sans-serif;text-anchor:middle}.bt{border-collapse:collapse;width:100%;font-size:13px}.bt td,.bt th{border:1px solid var(--line);padding:4px;text-align:center}.bsc{overflow-x:auto}.bsign{display:flex;justify-content:space-between;margin-top:45px;font-size:13px}@media print{section{display:none!important}section.on{display:block!important}.no{display:none!important}.bt td,.bt th{border-color:#888;font-size:11px}#s-bbs input{border:0;padding:2px;background:transparent}}#side{position:fixed;top:0;left:0;bottom:0;width:250px;background:var(--head);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 10px 14px;overflow-y:auto;transform:translateX(-100%);transition:transform .2s;z-index:50}#side.open{transform:none}#scrim{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40}#scrim.open{display:block}.sb{display:block;width:100%;text-align:left;background:transparent;border:0;color:#dfe7ee;font:inherit;font-size:16px;padding:12px;border-radius:6px;cursor:pointer;margin:2px 0}.sb.on{background:var(--acc);color:var(--accink);font-weight:700}.sbt{color:#8fa1b0;font-size:12px;margin:14px 12px 4px;text-transform:uppercase;letter-spacing:.06em}#hb{position:absolute;left:10px;top:12px;background:transparent;border:1px solid #b8c3cc;color:#fff;border-radius:5px;font-size:20px;line-height:1;padding:6px 10px;cursor:pointer}#brand{padding-left:52px}body.out #side,body.out #hb,body.out #scrim{display:none!important}.pwrap{position:relative}.pwrap input{padding-right:50px}#eye{position:absolute;right:4px;top:50%;transform:translateY(-50%);background:transparent;border:0;color:var(--mute);padding:10px;cursor:pointer;line-height:0}.cw{margin:10px 0;padding-bottom:8px;border-bottom:1px dashed var(--line)}.cw .ci{margin:0 0 4px}.cr{font-size:14px;padding:8px}@media(min-width:900px){body:not(.out){padding-left:250px}#side{transform:none}#hb{display:none}#brand{padding-left:0}#scrim{display:none!important}}@media print{#side,#hb,#scrim{display:none!important}body{padding-left:0!important}}#hero{margin:0 0 14px}#hero img{width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.25)}@page prn{size:A4 portrait;margin:10mm}@page prnl{size:A4 landscape;margin:8mm}#s-prn{page:prn}#s-prn.land{page:prnl}#prn{background:#fff;color:#111;padding:14px;border-radius:8px}.pa4{color:#111;background:#fff;font-size:12px}.pa4 h2{text-align:center;margin:4px 0 10px;border-bottom:3px solid #a8431f;padding-bottom:4px;font-size:18px}.pa4 .bt td,.pa4 .bt th{border:1px solid #444;padding:6px;font-size:12px;color:#111}.pa4 td img{width:70px;height:auto;display:block;margin:2px auto}.pa4 .sig{display:flex;gap:14px;margin-top:46px}.pa4 .sig div{flex:1;border-top:1px solid #000;padding-top:4px;text-align:center;font-size:12px}.al{background:#fdecea;color:#7a1d12;border:1px solid #e0a39b;border-radius:8px;padding:10px 12px;margin-bottom:10px}@media print{body{background:#fff!important}#prn{padding:0;border-radius:0}}.pj{display:flex;align-items:center;gap:8px;margin:6px 0;color:var(--ink);font-size:15px}.pj input{width:auto;min-height:0}#offl{background:#f2b705;color:#1c2833;text-align:center;padding:6px 10px;font-size:13px;font-weight:600}details.hp{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px}details.hp summary{font-weight:700;cursor:pointer}details.hp ol,details.hp ul{margin:8px 0 0;padding-left:20px}details.hp li{margin:4px 0}.chart{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:12px}.chart h4{margin:0 0 6px;font-size:15px}.cv{font:11px sans-serif;fill:var(--ink)}.cl{font:11px sans-serif;fill:var(--mute)}.lg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px}.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}.tap{cursor:pointer}.tap:active{opacity:.7}.tap:focus-visible{outline:3px solid var(--acc)}.chart svg{display:block;margin:0 auto;max-width:460px;max-height:190px}</style>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+<header>
+<button id="hb" type="button" aria-label="Open menu">☰</button><button id="so">Sign out</button>
+<div id="brand"><img id="blogo" alt="" style="display:none"><div><h1 id="bname">Daily Progress Report</h1>
+<p id="bsub">Aluminium formwork site</p></div></div>
+</header>
+<aside id="side" aria-label="Menu">
+<button class="sb" data-go="dash" type="button">🏠 Dashboard</button>
+<div class="sbt">Departments</div>
+<button class="sb" data-go="dpr" type="button">📝 Daily Progress</button>
+<button class="sb" data-go="formwork" type="button">🧱 Formwork</button>
+<button class="sb" data-go="safety" type="button">🦺 Safety</button>
+<button class="sb" data-go="quality" type="button">✅ Quality</button>
+<button class="sb" data-go="bbs" type="button">📐 BBS</button>
+<button class="sb" data-go="files" type="button">📁 Files</button>
+<button class="sb" data-go="stock" type="button">📦 Stock</button>
+<button class="sb" data-go="cast" type="button">🏗 Casting and Stripping</button>
+<button class="sb" data-go="draw" type="button">📚 Drawings</button>
+<button class="sb" data-go="projects" type="button">🏢 Projects and Sites</button>
+<button class="sb" data-go="bills" id="sbbill" type="button" style="display:none">💰 Billing</button>
+<div class="sbt">Account</div>
+<button class="sb" data-go="team" id="sbteam" type="button" style="display:none">👥 Team and logins</button>
+<button class="sb" data-go="set" id="sbset" type="button" style="display:none">⚙ Company</button>
+<button class="sb" data-go="log" id="sblog" type="button" style="display:none">🕑 Activity log</button>
+<button class="sb" data-go="help" type="button">❓ How to use</button>
+<button class="sb" data-go="pw" type="button">🔑 Change password</button>
+<button class="sb" data-go="out" type="button">Sign out</button>
+</aside>
+<div id="scrim"></div>
+<div id="offl" style="display:none">⚠ You are offline. Your work is saved on this phone and will upload when the network is back.</div>
+<main>
+<section id="s-login"><fieldset><legend>Sign in</legend>
+<label for="em">Username or email</label><input id="em" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false">
+<label for="pw">Password</label><div class="pwrap"><input id="pw" type="password" autocomplete="current-password"><button type="button" id="eye" aria-label="Show password" aria-pressed="false"></button></div>
+<p style="color:var(--mute);font-size:13px;margin:10px 2px 0">Enter the username given by your admin (for example: ramesh), or your email.</p>
+</fieldset><button class="btn" id="li">Sign in</button><div class="msg" id="m0" role="status"></div></section>
+<section id="s-dash"><p id="who" style="color:var(--mute);margin:0 0 10px"></p>
+<div id="alerts"></div>
+<div id="hero" style="display:none"><img id="heroimg" alt="Site dashboard picture"></div><div class="cards" id="cards"></div>
+<div id="psum"></div><div id="hodnot"></div><div id="charts"></div>
+<div class="acts" style="display:none"><button class="btn" id="bn">📝 New daily report</button><button class="btn alt" id="bf">🧱 Formwork checklist</button><button class="btn alt" id="bs">🦺 Safety checklist</button><button class="btn alt" id="bq">✅ Quality checklist</button><button class="btn alt" id="bb">📐 BBS Maker</button></div>
+<button class="btn line" id="bset" style="display:none;margin-top:10px">⚙ Company name and logo (admin)</button>
+<h3 style="margin:18px 0 8px">Needs your approval</h3><div id="pend"></div>
+</section>
+<section id="s-set"><fieldset><legend>Company settings</legend>
+<label for="coname">Company name</label><input id="coname">
+<label for="cotag">Tagline (optional)</label><input id="cotag">
+<label for="codom">Company email domain (used for logins)</label><input id="codom" placeholder="e.g. mycompany.com" autocapitalize="none" autocorrect="off" spellcheck="false">
+<label for="cologo">Company logo</label><input type="file" id="cologo" accept="image/*">
+<div style="margin-top:10px"><img id="coprev" alt="" style="display:none;max-height:90px;max-width:100%;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px"></div>
+<button class="btn line" id="corm" type="button" style="margin-top:10px">Remove logo</button>
+</fieldset><button class="btn" id="cosave">Save company details</button><div class="msg" id="m6" role="status"></div><fieldset style="margin-top:16px"><legend>Dashboard picture</legend>
+<input type="file" id="hfile" accept="image/*"><div style="margin-top:10px"><img id="hprev" alt="" style="display:none;width:100%;border-radius:8px"></div>
+<button class="btn" id="hsave" type="button" style="margin-top:10px">Save dashboard picture</button>
+<button class="btn line" id="hrm" type="button" style="margin-top:10px">Remove picture</button>
+<div class="msg" id="m7" role="status"></div></fieldset>
+<button class="btn line" id="coback">Back to dashboard</button></section>
+<section id="s-bbs"><div id="bbrand"></div><h2 style="text-align:center;margin:6px 0 10px;border-bottom:4px solid #a8431f;padding-bottom:4px">Bar Bending Schedule</h2>
+<div class="sgrid" id="binfo"></div>
+<div class="no"><fieldset style="margin-top:12px"><legend>Add bar</legend><div class="sgrid">
+<div><label for="bm">Member (beam, column...)</label><input id="bm"></div><div><label for="bk">Bar mark</label><input id="bk"></div>
+<div><label for="bshape">Shape</label><select id="bshape"></select></div><div><label for="bdia">Dia (mm)</label><select id="bdia"></select></div>
+<div><label for="bnm">No. of members</label><input id="bnm" type="number" min="1" value="1"></div><div><label for="bnb">Bars per member</label><input id="bnb" type="number" min="1" value="1"></div></div>
+<svg id="bpv" viewBox="0 0 300 120" role="img" aria-label="Shape drawing"></svg>
+<div class="sgrid" id="bdims"></div><div id="blive" style="font-weight:700;margin:8px 0" aria-live="polite"></div>
+<button class="btn" id="badd" type="button">Add to schedule</button></fieldset></div>
+<h3 style="margin:10px 0 6px">Schedule</h3><div class="bsc"><table class="bt" id="blist"></table></div>
+<h3 style="margin:14px 0 6px">Steel summary by diameter</h3><div class="bsc"><table class="bt" id="bsum"></table></div>
+<div class="bsign"><span>Prepared by</span><span>Site Engineer</span><span>Approved by</span></div>
+<div class="acts no" style="margin-top:16px"><button class="btn" id="bsave" type="button">Save schedule</button><button class="btn alt" id="bxl" type="button">Download Excel</button><button class="btn alt" id="bpdf" type="button">PDF (print)</button><button class="btn line" id="bnew" type="button">New schedule</button><button class="btn line" id="bback" type="button">Back</button></div>
+<div class="msg no" id="bmsg" role="status"></div></section>
+<section id="s-dept"><h2 id="dt" style="margin:0 0 10px"></h2><div class="cards" id="dcards"></div><div id="dsum"></div>
+<button class="btn" id="dnew" type="button" style="margin-bottom:6px"></button>
+<button class="btn line" id="dblank" type="button" style="display:none;margin-bottom:6px">Print blank A4 form</button>
+<div id="obsbox" style="display:none"><h3 id="obh" style="margin:18px 0 8px">Observations</h3>
+<button class="btn alt" id="obnew" type="button">+ New observation</button>
+<div class="acts" style="margin-top:8px"><button class="btn line" id="obxl" type="button">Download Excel</button><button class="btn line" id="obpdf" type="button">PDF report (A4)</button></div><div class="msg" id="obm" role="status"></div>
+<div class="row" style="margin-top:10px"><div><label for="obfs">Status</label><select id="obfs"><option>All</option><option>Open</option><option>Rectified</option><option>Closed</option><option>Overdue</option></select></div><div><label for="obfv">Severity</label><select id="obfv"><option>All</option><option>High</option><option>Medium</option><option>Low</option></select></div></div>
+<input id="obq" placeholder="Search project, location or category" style="margin-top:8px"><div id="oblist" style="margin-top:10px"></div></div>
+<input id="dsearch" placeholder="Search drawing number, title or project" style="display:none;margin-bottom:8px">
+<h3 id="dph" style="margin:18px 0 8px">Needs your approval</h3><div id="dpend"></div>
+<h3 id="dlh" style="margin:18px 0 8px">All records</h3>
+<select id="dfs" style="display:none;margin-bottom:8px"><option>All</option><option>Pending</option><option>Approved</option><option>Rejected</option></select><div id="dlist"></div></section>
+<section id="s-obs"><fieldset><legend id="ot"></legend><div id="of"></div></fieldset>
+<fieldset id="orect" style="display:none"><legend>Rectification</legend><label for="oact">Action taken *</label><textarea id="oact"></textarea><label for="odate2">Rectified on</label><input type="date" id="odate2"><label for="opa">Photo after rectification (optional)</label><input type="file" id="opa" accept="image/*"><img id="opaprev" alt="" style="display:none;width:100%;border-radius:8px;margin-top:8px"><button class="btn" id="orbtn" type="button" style="margin-top:10px">Mark as rectified</button></fieldset>
+<fieldset id="oclose" style="display:none"><legend>Verification</legend><label for="ocn">Note (optional)</label><textarea id="ocn"></textarea><div class="acts" style="margin-top:10px"><button class="btn" id="ocbtn" type="button" style="background:var(--ok);color:#fff">Close observation</button><button class="btn alt" id="oreo" type="button">Reopen</button></div></fieldset>
+<button class="btn" id="osave" type="button">Save observation</button><div class="msg" id="om" role="status"></div>
+<button class="btn line" id="odel" type="button" style="display:none;margin-bottom:10px">Delete this observation</button>
+<button class="btn alt" id="oprn" type="button" style="display:none;margin-bottom:10px">Print A4</button>
+<button class="btn line" id="oback" type="button">Back</button></section>
+<section id="s-prn"><div class="acts no" style="margin-bottom:12px"><button class="btn" id="pr_go" type="button">Print / Save as PDF</button><button class="btn line" id="pr_back" type="button">Back</button></div><div id="prn"></div></section>
+<section id="s-team"><h2 style="margin:0 0 10px">👥 Team and logins</h2><div class="cards" id="tcards"></div>
+<button class="btn" id="tnew" type="button" style="margin-bottom:10px">+ New employee and login</button>
+<button class="btn line" id="troles" type="button" style="margin-bottom:10px">Manage roles</button>
+<select id="tfilt" style="margin-bottom:8px"></select>
+<input id="tq" placeholder="Search name, employee ID or username" style="margin-bottom:8px"><div id="tlist"></div></section>
+<section id="s-tform"><fieldset><legend id="tft">New employee</legend>
+<label for="tf_name">Full name *</label><input id="tf_name">
+<label for="tf_emp">Employee ID</label><input id="tf_emp">
+<label for="tf_role">Role *</label><select id="tf_role"><option value="supervisor">Supervisor</option><option value="engineer">Engineer</option><option value="safety">Safety officer</option><option value="quality">Quality engineer</option><option value="siteadmin">Site admin (approves site work)</option><option value="admin">HOD admin (full access)</option></select>
+<div id="tf_pjbox"><label>Projects this person can open</label><label class="pj"><input type="checkbox" id="tf_all"> All projects (no limit)</label><div id="tf_pjl"></div><p style="color:var(--mute);font-size:13px;margin:4px 0 0">Tick the projects. Do not rename a project later, or old records will stop matching. Admins always see everything.</p></div>
+<label for="tf_dept">Department or designation</label><input id="tf_dept">
+<label for="tf_phone">Phone</label><input id="tf_phone" type="tel">
+<div id="tf_new"><label for="tf_user">Username *</label><input id="tf_user" autocapitalize="none" autocorrect="off" spellcheck="false"><label>Login email</label><div id="tf_mail" style="font-weight:700;padding:8px 0"></div>
+<label for="tf_pw">Temporary password</label><div class="row"><input id="tf_pw" autocapitalize="none" autocorrect="off" spellcheck="false"><button class="btn line" id="tf_gen" type="button">Generate</button></div></div>
+<div id="tf_pwbox" style="display:none"><label for="tf_npw">Set a new password for this person</label><input id="tf_npw" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="at least 6 characters"><button class="btn alt" id="tf_setpw" type="button" style="margin-top:8px">Set password now</button></div>
+<div id="tf_old" style="display:none"><label for="tf_act">Account</label><select id="tf_act"><option value="1">Active</option><option value="0">Switched off</option></select><p id="tf_info" style="color:var(--mute);font-size:13px"></p></div>
+</fieldset>
+<button class="btn" id="tf_save" type="button">Save</button><div class="msg" id="tf_msg" role="status"></div>
+<div id="tf_cred" style="display:none;margin-bottom:12px"></div>
+<button class="btn line" id="tf_reset" type="button" style="display:none;margin-bottom:10px">Send password reset email</button>
+<button class="btn line" id="tf_back" type="button">Back</button></section>
+<section id="s-pw"><fieldset><legend>Change my password</legend><label for="pw1">New password</label><input id="pw1" type="password" autocomplete="new-password"><label for="pw2">Repeat new password</label><input id="pw2" type="password" autocomplete="new-password"></fieldset><button class="btn" id="pwsave" type="button">Save new password</button><div class="msg" id="pwm" role="status"></div><button class="btn line" id="pwback" type="button">Back to dashboard</button></section>
+<section id="s-log"><h2 style="margin:0 0 10px">🕑 Activity log</h2><p style="color:var(--mute);font-size:13px;margin:0 0 8px">Approvals, rejections, deletions and user changes. Only HOD admin can see this. Latest 200 entries.</p><input id="lq" placeholder="Search person, action or record" style="margin-bottom:8px"><div id="llist"></div></section>
+<section id="s-help"><h2 style="margin:0 0 6px">❓ অ্যাপ কীভাবে ব্যবহার করবেন</h2><p style="color:var(--mute);font-size:14px;margin:0 0 12px">নিজের রোল অনুযায়ী অংশটি খুলুন। (How to use this app, by role.)</p>
+<details class="hp" open><summary>১. শুরু: লগইন ও ফোনে ইনস্টল</summary><ol><li>ইউজারনেম ও পাসওয়ার্ড দিয়ে ঢুকুন। পাসওয়ার্ডের পাশে চোখের আইকনে চেপে দেখে নিতে পারেন।</li><li>প্রথমবার ঢুকে মেনু (☰) থেকে <b>Change password</b> চেপে নিজের পাসওয়ার্ড দিন।</li><li>ফোনে ইনস্টল: Chrome-এর তিন ডট (⋮) চাপুন, তারপর <b>Install app</b> বা <b>Add to Home screen</b>। হোম স্ক্রিনে অ্যাপের আইকন আসবে।</li><li>নেট না থাকলে ওপরে হলুদ সতর্কতা আসবে। কাজ করুন, ফোনে জমা থাকবে, নেট এলে নিজে আপলোড হবে।</li></ol></details>
+<details class="hp"><summary>২. সুপারভাইজার: প্রতিদিনের কাজ</summary><ol><li>মেনু → <b>Daily Progress</b> → নতুন রিপোর্ট: কাজের পরিমাণ, ঠিকাদারওয়ারি লেবার (Carpenter, Mason, Helper...), মাল ও সমস্যা লিখে জমা দিন।</li><li><b>Formwork / Safety / Quality</b> থেকে চেকলিস্ট ভরুন। প্রতিটি পয়েন্টে OK, Not OK বা N/A দিন। Not OK হলে সমস্যা লেখা বাধ্যতামূলক।</li><li>কোনো ত্রুটি দেখলে Safety বা Quality পাতায় <b>New observation</b> চেপে ছবিসহ লিখুন।</li><li>Reject হলে রিপোর্ট বা চেকলিস্ট খুলে <b>Edit and resubmit</b> চাপুন।</li></ol></details>
+<details class="hp"><summary>৩. অনুমোদনের ধাপ (কে কী Approve করে)</summary><ul><li><b>দৈনিক রিপোর্ট ও ফর্মওয়ার্ক চেকলিস্ট:</b> Site admin বা ইঞ্জিনিয়ার</li><li><b>সেফটি চেকলিস্ট ও অবজারভেশন বন্ধ করা:</b> সেফটি অফিসার</li><li><b>কোয়ালিটি চেকলিস্ট ও অবজারভেশন বন্ধ করা:</b> কোয়ালিটি ইঞ্জিনিয়ার</li><li><b>HOD admin:</b> সব দেখে, সব Approve করতে পারে, সব মুছতে পারে, কর্মী তৈরি করে</li><li>অপেক্ষমাণ অনুমোদন ড্যাশবোর্ডে <b>Needs your approval</b>-এ দেখায়।</li></ul></details>
+<details class="hp"><summary>৪. অবজারভেশন: খোলা থেকে বন্ধ</summary><ol><li><b>Open:</b> ত্রুটি ছবিসহ লেখা হলো, দায়িত্বপ্রাপ্ত ব্যক্তি ও শেষ তারিখ দেওয়া থাকে।</li><li><b>Rectified:</b> সাইটের লোক ঠিক করে "Action taken" ও ছবি দিয়ে চিহ্নিত করে।</li><li><b>Closed:</b> সেফটি অফিসার বা কোয়ালিটি ইঞ্জিনিয়ার যাচাই করে বন্ধ করে। ঠিক না হলে Reopen।</li><li>শেষ তারিখ পেরোলে ড্যাশবোর্ডে লাল সতর্কতা আসে।</li></ol></details>
+<details class="hp"><summary>৫. বিল: ইঞ্জিনিয়ার থেকে পেমেন্ট</summary><ol><li><b>ইঞ্জিনিয়ার বা Site admin:</b> মেনু → Billing → নতুন বিল। ঠিকাদার, কাজের তালিকা, পরিমাণ, রেট ও কর্তন লিখে জমা দেন।</li><li><b>Billing department:</b> বিল যাচাই (Verify) বা Reject করে।</li><li><b>HOD admin:</b> যাচাই হওয়া বিল চূড়ান্ত Approve করে।</li><li><b>Billing department:</b> পেমেন্ট হলে তারিখ ও রেফারেন্স দিয়ে <b>Paid</b> চিহ্নিত করে।</li><li>বিলের A4 প্রিন্ট আছে।</li></ol></details>
+<details class="hp"><summary>৬. স্টক, কাস্টিং, ড্রয়িং, BBS</summary><ul><li><b>Stock:</b> মাল আসলে Inward, গেলে Outward। স্টকের বেশি Outward দেওয়া যায় না।</li><li><b>Casting and Stripping:</b> কাস্টিংয়ের তারিখ দিলে ৭ ও ২৮ দিনের কিউব পরীক্ষার তারিখ নিজে বের হয়।</li><li><b>Drawings:</b> নম্বর, Revision ও ফাইলের লিংক। পুরোনোটি Superseded করুন।</li><li><b>BBS:</b> আকার বেছে মাপ লিখলে কাটার দৈর্ঘ্য ও ওজন নিজে হিসাব হয়। Excel বা PDF নামে।</li></ul></details>
+<details class="hp"><summary>৭. HOD admin: নিয়ন্ত্রণ</summary><ol><li><b>Team and logins:</b> কর্মী, Employee ID, ইউজারনেম, অস্থায়ী পাসওয়ার্ড, রোল ও প্রজেক্ট ঠিক করুন। নিজের রোল (যেমন Store keeper) যোগ করতে <b>Manage roles</b>।</li><li><b>Company:</b> কোম্পানির নাম, লোগো, ইমেল ডোমেইন ও ড্যাশবোর্ডের ছবি।</li><li><b>Activity log:</b> কে কখন কী Approve, Reject বা মুছল।</li><li>ড্যাশবোর্ডে প্রজেক্ট-অনুযায়ী সারাংশ, গ্রাফ ও Not OK পয়েন্টের হাইলাইট শুধু আপনি দেখেন।</li></ol></details>
+<details class="hp"><summary>৮. ড্যাশবোর্ডের কার্ড ও ফাইল</summary><ul><li>ড্যাশবোর্ডের যেকোনো সংখ্যার কার্ডে চাপলে সংশ্লিষ্ট তালিকা খোলে। যেমন "Formwork checklists pending" চাপলে শুধু অপেক্ষমাণ ফর্মওয়ার্ক চেকলিস্ট দেখায়।</li><li>অনুমোদিত চেকলিস্ট ও সংরক্ষিত BBS ড্যাশবোর্ডে আসে না। মেনুর <b>📁 Files</b>-এ প্রজেক্ট ও বিভাগ অনুযায়ী জমা থাকে।</li></ul></details>
+<button class="btn line" id="helpback" type="button">Back to dashboard</button></section>
+<section id="s-roles"><h2 style="margin:0 0 6px">Manage roles</h2><p style="color:var(--mute);font-size:14px;margin:0 0 10px">Add your own roles, for example Store keeper or Planning engineer. Choose which built-in role it works like. Permissions always come from that built-in role.</p>
+<fieldset><legend>New role</legend><label for="rl_name">Role name</label><input id="rl_name"><label for="rl_base">Works like</label><select id="rl_base"></select></fieldset>
+<button class="btn" id="rl_add" type="button">Add role</button><div class="msg" id="rl_msg" role="status"></div>
+<h3 style="margin:14px 0 8px">Your roles</h3><div id="rl_list"></div><button class="btn line" id="rl_back" type="button">Back</button></section>
+<section id="s-bform"><fieldset><legend id="bft">New bill</legend>
+<div class="row"><div><label for="bf_no">Bill no.</label><input id="bf_no"></div><div><label for="bf_date">Bill date</label><input type="date" id="bf_date"></div></div>
+<label for="bf_proj">Project *</label><input id="bf_proj" list="projdl">
+<label for="bf_con">Contractor *</label><input id="bf_con">
+<label for="bf_type">Bill type</label><select id="bf_type"><option>Running bill</option><option>Final bill</option><option>Advance</option></select>
+<div class="row"><div><label for="bf_from">Period from</label><input type="date" id="bf_from"></div><div><label for="bf_to">Period to</label><input type="date" id="bf_to"></div></div></fieldset>
+<fieldset><legend>Work items</legend><div id="bf_items"></div><button class="btn line" id="bf_add" type="button">+ Add item</button></fieldset>
+<fieldset><legend>Tax and deductions</legend><div class="row"><div><label for="bf_gst">GST %</label><input id="bf_gst" type="number" step="any" value="0"></div><div><label for="bf_ret">Retention %</label><input id="bf_ret" type="number" step="any" value="5"></div></div>
+<div class="row"><div><label for="bf_adv">Advance recovery (₹)</label><input id="bf_adv" type="number" step="any"></div><div><label for="bf_oth">Other deduction (₹)</label><input id="bf_oth" type="number" step="any"></div></div><div id="bf_tot" style="font-weight:700;margin-top:10px"></div></fieldset>
+<fieldset><legend>Note</legend><textarea id="bf_note"></textarea></fieldset>
+<button class="btn" id="bf_save" type="button">Submit bill</button><div class="msg" id="bf_msg" role="status"></div><button class="btn line" id="bf_back" type="button">Back</button></section>
+<section id="s-bview"><div id="bv"></div><div id="bv_act"></div><div class="msg" id="bv_msg" role="status"></div><button class="btn alt" id="bv_print" type="button" style="margin-bottom:10px">Print A4</button><button class="btn line" id="bv_del" type="button" style="display:none;margin-bottom:10px">Delete this bill (HOD)</button><button class="btn line" id="bv_back" type="button">Back</button></section>
+<section id="s-files"><h2 style="margin:0 0 6px">📁 Files</h2><p style="color:var(--mute);font-size:14px;margin:0 0 10px">Approved checklists and saved BBS schedules are kept here. Tap a folder to filter, tap again for all.</p><div class="cards" id="fcards"></div>
+<div class="row"><div><label for="ffp">Project</label><select id="ffp"></select></div><div><label for="ffq">Search</label><input id="ffq" placeholder="floor, tower, person"></div></div>
+<h3 id="fhead" style="margin:14px 0 8px"></h3><div id="flist"></div></section>
+<section id="s-mod"><fieldset><legend id="mt"></legend><div id="mf"></div></fieldset>
+<button class="btn" id="msave" type="button">Save</button><div class="msg" id="mm" role="status"></div>
+<button class="btn line" id="mdel" type="button" style="display:none;margin-bottom:10px">Delete this record</button>
+<button class="btn line" id="mback" type="button">Back</button></section>
+<datalist id="projdl"></datalist>
+<datalist id="itemdl"><option value="Steel TMT 8mm"><option value="Steel TMT 10mm"><option value="Steel TMT 12mm"><option value="Steel TMT 16mm"><option value="Steel TMT 20mm"><option value="Steel TMT 25mm"><option value="Cement"><option value="Plywood"><option value="Aluminium wall panel"><option value="Aluminium slab panel"><option value="Props"><option value="Pins and wedges"><option value="Tie rods"><option value="RMC concrete"></datalist>
+<section id="s-chk"><fieldset><legend id="ctitle">Checklist</legend>
+<div class="row"><div><label for="cdate">Date</label><input type="date" id="cdate"></div><div><label for="cproj">Project</label><input id="cproj" list="projdl"></div></div>
+<div class="row"><div><label for="ctower">Tower</label><input id="ctower"></div><div><label for="cfloor">Floor</label><input id="cfloor"></div></div>
+</fieldset><fieldset><legend>Check items</legend><div id="citems"></div></fieldset>
+<fieldset><legend>Remarks</legend><textarea id="crem"></textarea></fieldset>
+<button class="btn" id="csave">Submit checklist</button><div class="msg" id="m4" role="status"></div></section>
+<section id="s-cview"><div id="crep"></div>
+<div id="crv" style="display:none;margin-bottom:12px"><label for="cn">Note (optional)</label><textarea id="cn"></textarea><div class="acts" style="margin-top:10px"><button class="btn" id="cap" style="background:var(--ok);color:#fff">Approve</button><button class="btn alt" id="crj">Reject</button></div></div>
+<button class="btn" id="crw" type="button" style="display:none;margin-bottom:12px">Edit and resubmit</button>
+<p class="msg" id="m5" role="status"></p><button class="btn alt" id="cpr" type="button" style="margin-bottom:10px">Print A4</button><button class="btn line" id="cdel" type="button" style="display:none;margin-bottom:10px">Delete this checklist (HOD)</button><button class="btn line" id="cback">Back</button></section>
+<section id="s-new">
+<fieldset><legend>Site details</legend>
+<div class="row"><div><label for="date">Date</label><input type="date" id="date"></div>
+<div><label for="shift">Shift</label><select id="shift"><option>Day</option><option>Night</option></select></div></div>
+<label for="proj">Project name</label><input id="proj" list="projdl" placeholder="e.g. Site A">
+<div class="row"><div><label for="tower">Tower</label><input id="tower" placeholder="T1"></div>
+<div><label for="floor">Floor</label><input id="floor" placeholder="5"></div></div>
+<label for="sup">Supervisor name</label><input id="sup">
+</fieldset>
+<fieldset><legend>Today’s work</legend>
+<div class="work"><b>Shuttering</b><div><label for="w0" style="margin:0">Quantity (m²)</label><input id="w0" type="number" inputmode="decimal"></div><div><label for="p0" style="margin:0">%</label><input id="p0" type="number" inputmode="numeric" max="100"></div></div>
+<div class="work"><b>Reinforcement</b><input id="w1" type="number" inputmode="decimal" aria-label="Reinforcement quantity (kg)" placeholder="kg"><input id="p1" type="number" inputmode="numeric" max="100" aria-label="Reinforcement percent"></div>
+<div class="work"><b>Casting</b><input id="w2" type="number" inputmode="decimal" aria-label="Casting quantity (m³)" placeholder="m³"><input id="p2" type="number" inputmode="numeric" max="100" aria-label="Casting percent"></div>
+<div class="work"><b>Stripping</b><input id="w3" type="number" inputmode="decimal" aria-label="Stripping quantity (m²)" placeholder="m²"><input id="p3" type="number" inputmode="numeric" max="100" aria-label="Stripping percent"></div>
+</fieldset>
+<fieldset><legend>Labour by contractor</legend>
+<div id="labrows"></div>
+<div id="labtot">Total workers: 0</div>
+<button class="btn line" id="addcon" type="button">+ Add another contractor</button>
+</fieldset>
+<fieldset><legend>Materials and issues</legend>
+<label for="mat">Materials used</label><textarea id="mat" placeholder="e.g. cement, rebar, panels, pins and wedges"></textarea>
+<label for="iss">Issues or reasons for delay</label><textarea id="iss" placeholder="e.g. rain, material shortage, drawing pending"></textarea>
+<label for="nxt">Tomorrow’s work</label><textarea id="nxt"></textarea>
+</fieldset>
+<button class="btn" id="save">Submit report</button>
+<div class="msg" id="m1" role="status"></div>
+</section>
+<section id="s-list"><button class="btn" id="bnr" type="button" style="margin-bottom:12px">📝 New daily report</button><div class="row"><div><label for="xf">From date</label><input type="date" id="xf"></div><div><label for="xt">To date</label><input type="date" id="xt"></div></div>
+<label for="rfs">Status</label><select id="rfs"><option>All</option><option>Pending</option><option>Approved</option><option>Rejected</option></select>
+<button class="btn alt" id="xl" style="margin:12px 0 4px">Download Excel</button><div class="msg" id="m3" role="status"></div><div id="list"></div></section>
+<section id="s-view">
+<div id="rep"><div class="empty">Choose a report from Saved reports.</div></div>
+<div id="rv" style="display:none;margin-bottom:12px"><label for="rn">Note (optional)</label><textarea id="rn"></textarea><div class="acts" style="margin-top:10px"><button class="btn" id="ap" style="background:var(--ok);color:#fff">Approve</button><button class="btn alt" id="rj">Reject</button></div></div>
+<button class="btn" id="rs" style="display:none;margin-bottom:12px">Edit and resubmit</button>
+<div class="acts">
+<a class="btn" id="wa" target="_blank" rel="noopener" style="text-align:center;text-decoration:none">Send on WhatsApp</a>
+<button class="btn alt" id="cp">Copy as text</button>
+<button class="btn alt" id="rpr" type="button">Print / PDF (A4)</button>
+<button class="btn line" id="del">Delete this report</button>
+</div>
+<p class="msg" id="m2" role="status"></p>
+<p style="color:var(--mute);font-size:14px">To make a PDF, use Export → PDF for this page.</p>
+</section>
+</main>
+<script type="module">
+import {initializeApp,deleteApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,signOut,createUserWithEmailAndPassword,sendPasswordResetEmail,updatePassword} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {initializeFirestore,persistentLocalCache,persistentMultipleTabManager,collection,doc,getDoc,setDoc,updateDoc as _upd,deleteDoc as _del,query,where,orderBy,limit,onSnapshot,serverTimestamp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const firebaseConfig={apiKey:"AIzaSyAXPXt8A26DpbOOXo3a7LuorPcBd8iKvII",authDomain:"mivan-dpr.firebaseapp.com",projectId:"mivan-dpr",appId:"1:646657742499:web:bebb3f65bdd068e0381116"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app);
+const db=initializeFirestore(app,{localCache:persistentLocalCache({tabManager:persistentMultipleTabManager()})});
+const updateDoc=(ref,data)=>{const i=recInfo(ref.path);return _upd(ref,data).then(r=>{logAct(data&&data.status?"Status: "+data.status:"Updated",i.t,i.proj);return r})};
+const deleteDoc=ref=>{const i=recInfo(ref.path);return _del(ref).then(r=>{logAct("Deleted",i.t,i.proj);return r})};
+const $=i=>document.getElementById(i);
+let LG=[],CR=[],billsL=[],U=[],tEdit=null,mkUid=null,obsL=[],ob={kind:"safety",id:null,photo:"",after:""},hero="",newHero,M={projects:[],stock:[],cast:[],draw:[]},munsubs=[],mT=null,mId=null,mR=null,ckEdit=null,dq="",curDept="dash",co={},newLogo,bbsL=[],bunsub=null,B={id:null,info:{},rows:[]},me=null,store=[],cur=null,unsub=null,editId=null,cks=[],curC=null,cunsub=null,cType=null;
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const names=["Shuttering","Reinforcement","Casting","Stripping"],units=["m²","kg","m³","m²"];
+const TR=[["carp","Carpenter"],["mason","Mason"],["helper","Helper"],["bender","Bar bender"],["other","Other"]];
+const rowTot=o=>TR.reduce((a,t)=>a+(parseFloat(o[t[0]])||0),0);
+const tot=L=>(L||[]).reduce((a,o)=>a+rowTot(o),0);
+const sumTr=(r,k)=>(r.labour||[]).reduce((a,x)=>a+(parseFloat(x[k])||0),0);
+function getLabour(){return [...document.querySelectorAll("#labrows .lr")].map(d=>{const o={con:d.querySelector(".lc").value.trim()};d.querySelectorAll(".lt").forEach(i=>{o[i.dataset.k]=i.value.trim()});return o}).filter(o=>o.con||TR.some(t=>o[t[0]]))}
+function upTot(){$("labtot").textContent="Total workers: "+tot(getLabour())}
+function addRow(v){
+ v=v||{};
+ const d=document.createElement("div");d.className="lr";
+ let h='<label>Contractor name</label><input class="lc" value="'+esc(v.con||"")+'"><div class="g">';
+ TR.forEach(t=>{h+='<div><label>'+t[1]+'</label><input class="lt" data-k="'+t[0]+'" type="number" inputmode="numeric" min="0" value="'+esc(v[t[0]]||"")+'"></div>'});
+ h+='</div>';
+ if($("labrows").children.length)h+='<button type="button" class="btn line rm" style="margin-top:8px;padding:8px">Remove this contractor</button>';
+ d.innerHTML=h;$("labrows").appendChild(d);
+ const b=d.querySelector(".rm");if(b)b.onclick=()=>{d.remove();upTot()};
+}
+function setLab(arr){$("labrows").innerHTML="";(arr&&arr.length?arr:[{}]).forEach(addRow);upTot()}
+function resetLab(){setLab([])}
+function labHtml(r){
+ if(!r.labour||!r.labour.length)return "<p><b>Workers:</b> "+esc(r.lab||0)+" | <b>Contractor:</b> "+esc(r.con)+"</p>";
+ return "<p><b>Labour (total "+esc(r.lab||tot(r.labour))+"):</b></p><div style=\"overflow-x:auto\"><table><tr><th>Contractor</th>"+TR.map(t=>"<th>"+t[1]+"</th>").join("")+"<th>Total</th></tr>"+r.labour.map(o=>"<tr><td>"+esc(o.con)+"</td>"+TR.map(t=>"<td>"+esc(o[t[0]]||0)+"</td>").join("")+"<td>"+rowTot(o)+"</td></tr>").join("")+"</table></div>";
+}
+function labText(r){
+ if(!r.labour||!r.labour.length)return "\nWorkers: "+(r.lab||0)+" (Contractor: "+r.con+")";
+ return "\nLabour (total "+(r.lab||tot(r.labour))+"):\n"+r.labour.map(o=>"- "+(o.con||"Contractor")+": "+TR.filter(t=>o[t[0]]).map(t=>t[1]+" "+o[t[0]]).join(", ")).join("\n");
+}
+const today=()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+const CK={
+ formwork:{icon:"🧱",title:"Formwork checklist",who:"Engineer or admin",items:["Panels cleaned and release agent applied","Wall and slab panels aligned","Kicker and starter level verified","Pins and wedges fixed on all joints","Props and soffit height checked","Tie rods and spacers installed","Openings, sleeves and MEP embeds placed","Reinforcement cover blocks fixed","Shuttering plumb and level verified","Joints sealed against leakage"]},
+ safety:{icon:"🦺",title:"Safety checklist",who:"Safety officer or admin",items:["PPE worn by all workers (helmet, shoes, vest)","Edge protection and guard rails in place","Safety nets installed","Working platforms and scaffold stable and tagged","Ladders secured","Electrical panels, cables and ELCB safe","Fire extinguisher available","First aid kit available","Housekeeping done, debris cleared","Toolbox talk done today","Hoist or crane checked","Hazard areas barricaded with signage"]},
+ quality:{icon:"✅",title:"Quality checklist",who:"Quality engineer or admin",items:["Reinforcement as per drawing (dia, spacing, number)","Cover blocks and spacers fixed","Lap length and splices checked","Formwork dimensions and alignment verified","Concrete grade and mix as per approved design","Slump or flow test done","Cube samples taken and labelled","Concrete placed and compacted properly","Surface finish checked after stripping","Curing started on time"]}
+};
+const canApprove=t=>me&&(me.role==="admin"||(t==="formwork"&&(me.role==="engineer"||me.role==="siteadmin"))||(t==="safety"&&me.role==="safety")||(t==="quality"&&me.role==="quality"));
+const ckRow=c=>'<div class="item" tabindex="0" data-k="c" data-id="'+esc(c.id)+'"><b>'+esc(CK[c.type].title)+" - "+esc(c.proj)+" "+esc(c.tower)+" / "+esc(c.floor)+'</b><span>'+esc(c.date)+" | "+esc(c.createdByName||"")+'</span> <i class="badge st-'+esc(c.status||"submitted")+'">'+(ST[c.status]||"Pending")+'</i></div>';
+function renderDash(){
+ if(!me)return;
+ const t=today(),tr=store.filter(r=>r.date===t),workers=tr.reduce((a,r)=>a+(parseFloat(r.lab)||0),0);
+ const rp=store.filter(r=>(r.status||"submitted")==="submitted").length;
+ const fp=cks.filter(c=>c.type==="formwork"&&c.status==="submitted").length;
+ const sp=cks.filter(c=>c.type==="safety"&&c.status==="submitted").length;
+ const qp=cks.filter(c=>c.type==="quality"&&c.status==="submitted").length;
+ const rj=store.filter(r=>r.status==="rejected").length+cks.filter(c=>c.status==="rejected").length;
+ const cd=(n,l)=>'<div class="cd"><b>'+n+'</b><span>'+l+'</span></div>';
+ $("bset").style.display="none";
+ $("psum").innerHTML=(me.role==="admin"||me.role==="siteadmin")?projSummary():"";
+ $("hodnot").innerHTML=me.role==="admin"?notOkHtml():"";
+ $("charts").innerHTML=chartsHtml();
+ if(me.role==="admin")$("cards").insertAdjacentHTML("beforeend",'<div class="cd tap" data-go="hod" tabindex="0" role="button" style="border-left-color:#c0392b"><b>'+notOkAll().length+"</b><span>Not OK points (HOD only)</span></div>");
+ const od=obsL.filter(overdue);
+ $("alerts").innerHTML=od.length?'<div class="al">⚠ <b>'+od.length+" observation"+(od.length>1?"s are":" is")+" past the target date</b></div>"+od.slice(0,5).map(o=>'<div class="item" tabindex="0" data-k="o" data-id="'+esc(o.id)+'"><b>'+(o.kind==="safety"?"🦺 ":"✅ ")+esc(o.cat||"")+" - "+esc(o.proj)+" "+esc(o.tower||"")+" / "+esc(o.floor||"")+"</b><span>Target "+esc(o.tdate)+" | "+lateDays(o)+" days late | "+esc(o.who||"")+'</span> <i class="badge st-rejected">Overdue</i></div>').join(""):"";
+ $("who").textContent="Signed in as "+(me.name||"user")+" ("+(me.roleLabel||RL[me.role]||me.role)+")"+(me.emp?" | "+me.emp:"")+(me.projects?" | "+me.projects.join(", "):"");
+ const tc=(n,l,go)=>'<div class="cd tap" data-go="'+go+'" tabindex="0" role="button"><b>'+n+"</b><span>"+l+"</span></div>";
+ $("cards").innerHTML=tc(tr.length,"Reports today","rep:today")+tc(workers,"Workers today","rep:today")+tc(rp,"Reports pending","rep:Pending")+tc(fp,"Formwork checklists pending","ck:formwork:Pending")+tc(sp,"Safety checklists pending","ck:safety:Pending")+tc(qp,"Quality checklists pending","ck:quality:Pending")+tc(rj,"Rejected, need fixing","rej")+tc(cubeTodoAll().length,"Cube tests due","cast")+tc(obsL.filter(overdue).length,"Observations overdue","obs:overdue")+tc(obsL.filter(o=>o.kind==="safety"&&o.status!=="Closed").length,"Safety observations open","obs:safety:Open")+tc(obsL.filter(o=>o.kind==="quality"&&o.status!=="Closed").length,"Quality observations open","obs:quality:Open");
+ let h="";
+ if(["engineer","siteadmin","admin"].includes(me.role))store.filter(r=>(r.status||"submitted")==="submitted").forEach(r=>{h+='<div class="item" tabindex="0" data-k="r" data-id="'+esc(r.id)+'"><b>Daily report - '+esc(r.proj)+" "+esc(r.tower)+" / "+esc(r.floor)+'</b><span>'+esc(r.date)+" | "+esc(r.sup)+'</span> <i class="badge st-submitted">Pending</i></div>'});
+ cks.filter(c=>c.status==="submitted"&&canApprove(c.type)).forEach(c=>{h+=ckRow(c)});
+ $("pend").innerHTML=h||'<div class="empty">Nothing is waiting for your approval.</div>';
+ document.querySelectorAll("#alerts .item,#hodnot .item,#pend .item").forEach(n=>{const go=()=>n.dataset.k==="r"?openRep(n.dataset.id):n.dataset.k==="b"?openBbs(n.dataset.id):n.dataset.k==="m"?openMod(n.dataset.t,n.dataset.id):n.dataset.k==="o"?openObs(null,n.dataset.id):n.dataset.k==="bl"?openBill(n.dataset.id):openCk(n.dataset.id);n.onclick=go;n.onkeydown=e=>{if(e.key==="Enter")go()}});
+}
+function openChk(type){
+ cType=type;curDept=type;ckEdit=null;$("ctitle").textContent=CK[type].title;
+ $("cdate").value=today();$("cproj").value=$("cproj").value||$("proj").value;$("crem").value="";$("m4").textContent="";
+ $("citems").innerHTML=CK[type].items.map((t,i)=>'<div class="cw"><div class="ci"><span>'+esc(t)+'</span><select data-i="'+i+'"><option value="">Select</option><option value="ok">OK</option><option value="no">Not OK</option><option value="na">N/A</option></select></div><input class="cr" data-i="'+i+'" maxlength="160" placeholder="Remark or problem at this point (1-2 lines, optional)"></div>').join("");
+ show("s-chk");
+}
+function openCk(id){
+ const c=cks.find(x=>x.id===id);if(!c)return;curC=c;curDept=c.type;
+ const lab={ok:"OK",no:"Not OK",na:"N/A"};
+ const rows=(c.items||[]).map(i=>"<tr><td>"+esc(i.t)+'</td><td style="font-weight:'+(i.v==="no"?"700":"400")+";color:"+(i.v==="no"?"#c0392b":"#111")+'">'+(lab[i.v]||"")+"</td><td>"+esc(i.r||"")+"</td></tr>").join("");
+ $("crep").innerHTML=brandHtml()+"<h2>"+esc(CK[c.type].title)+"</h2><p>"+esc(c.date)+"</p><p><b>Project:</b> "+esc(c.proj)+" | <b>Tower:</b> "+esc(c.tower)+" | <b>Floor:</b> "+esc(c.floor)+"</p><p><b>Filled by:</b> "+esc(c.createdByName||"")+"</p><table><tr><th>Check</th><th>Result</th><th>Remark</th></tr>"+rows+"</table><p><b>Remarks:</b> "+esc(c.remarks)+"</p><p><b>Approval by:</b> "+CK[c.type].who+"</p><p><b>Status:</b> "+(ST[c.status]||"Pending")+(c.reviewedBy?" by "+esc(c.reviewedBy):"")+"</p>"+(c.reviewNote?"<p><b>Note:</b> "+esc(c.reviewNote)+"</p>":"");
+ $("crw").style.display=(c.status==="rejected"&&c.createdBy===me.uid)?"block":"none";$("cdel").style.display=me.role==="admin"?"block":"none";$("cdel").textContent="Delete this checklist (HOD)";$("cdel").dataset.ask="0";$("cn").value="";$("crv").style.display=(canApprove(c.type)&&c.status==="submitted")?"block":"none";$("m5").textContent="";show("s-cview");
+}
+async function reviewCk(st){
+ if(!curC)return;
+ const patch={status:st,reviewedBy:me.name||"Reviewer",reviewNote:$("cn").value.trim()};
+ try{
+  await Promise.race([updateDoc(doc(db,"checklists",curC.id),{...patch,reviewedAt:serverTimestamp()}),new Promise(res=>setTimeout(res,4000))]);
+  const i=cks.findIndex(x=>x.id===curC.id);if(i>=0)Object.assign(cks[i],patch);
+  openCk(curC.id);$("m5").textContent=st==="approved"?"Checklist approved.":"Checklist rejected.";
+ }catch(e){$("m5").textContent="Could not save. You may not have access."}
+}
+const ST={submitted:"Pending",approved:"Approved",rejected:"Rejected"};
+const err=(el,t)=>{$(el).style.color="#c0392b";$(el).textContent=t};
+function show(id){
+ ["s-login","s-dash","s-new","s-list","s-view","s-dept","s-chk","s-cview","s-set","s-bbs","s-mod","s-obs","s-prn","s-team","s-tform","s-pw","s-log","s-help","s-roles","s-bform","s-bview","s-files"].forEach(x=>{const el=$(x);if(el)el.classList.toggle("on",x===id)});
+ const am={"s-dash":"dash","s-new":"dpr","s-list":"dpr","s-view":"dpr","s-set":"set","s-bbs":"bbs","s-team":"team","s-tform":"team","s-roles":"team","s-pw":"pw","s-log":"log","s-help":"help","s-files":"files"};
+ const k=["s-dept","s-chk","s-cview","s-mod","s-obs","s-prn","s-bform","s-bview"].includes(id)?curDept:am[id];
+ document.querySelectorAll(".sb").forEach(b=>b.classList.toggle("on",b.dataset.go===k));
+ if(id==="s-list")renderList();
+ if(id==="s-dash")renderDash();
+ if(id==="s-dept")renderDept();
+ if(id==="s-team")renderTeam();
+ if(id==="s-log")renderLog();
+ if(id==="s-files")renderFiles();
+ window.scrollTo(0,0);
+}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.t));
+$("date").value=today();
+const toMail=v=>{v=v.trim();return v.includes("@")?v:v.toLowerCase().replace(/\s+/g,"")+"@"+(co.domain||"dpr.local")};
+const EYE='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+const EYE_OFF='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.94 10.94 0 0112 20C5 20 1 12 1 12a18.5 18.5 0 015.06-5.94M9.9 4.24A10.9 10.9 0 0112 4c7 0 11 8 11 8a18.5 18.5 0 01-2.16 3.19M14.12 14.12a3 3 0 11-4.24-4.24"/><path d="M1 1l22 22"/></svg>';
+$("eye").innerHTML=EYE;
+$("eye").onclick=()=>{const p=$("pw"),sh=p.type==="password";p.type=sh?"text":"password";$("eye").setAttribute("aria-label",sh?"Hide password":"Show password");$("eye").setAttribute("aria-pressed",sh?"true":"false");$("eye").innerHTML=sh?EYE_OFF:EYE};
+["em","pw"].forEach(i=>$(i).addEventListener("keydown",e=>{if(e.key==="Enter")$("li").click()}));
+$("li").onclick=async()=>{
+ $("m0").style.color="";$("m0").textContent="Signing in...";
+ try{await signInWithEmailAndPassword(auth,toMail($("em").value),$("pw").value)}
+ catch(e){err("m0","Wrong username or password. Check and try again.")}
+};
+$("so").onclick=()=>signOut(auth);
+onAuthStateChanged(auth,async u=>{
+ if(unsub){unsub();unsub=null}
+ if(cunsub){cunsub();cunsub=null}
+ if(bunsub){bunsub();bunsub=null}
+ munsubs.forEach(f=>f());munsubs=[];
+ if(!u){me=null;document.body.className="out";show("s-login");return}
+ let role=null,name="",emp="",projs=null,rl="";
+ try{const d=await getDoc(doc(db,"users",u.uid));if(d.exists()){role=d.data().role;name=d.data().name||"";emp=d.data().empId||"";projs=Array.isArray(d.data().projects)?d.data().projects:null;rl=d.data().roleLabel||""}}catch(e){}
+ if(!role){document.body.className="out";show("s-login");err("m0","Your account has no role yet, or it is switched off. Ask the admin.");signOut(auth);return}
+ me={uid:u.uid,role,name,emp,roleLabel:rl,projects:role==="admin"?null:projs};document.body.className="";$("sbset").style.display=role==="admin"?"block":"none";$("sbteam").style.display=role==="admin"?"block":"none";$("sblog").style.display=role==="admin"?"block":"none";$("sbbill").style.display=["admin","engineer","siteadmin","billing"].includes(role)?"block":"none";
+ if(name&&!$("sup").value)$("sup").value=name;
+ if(me.projects&&me.projects.length===1&&!$("proj").value)$("proj").value=me.projects[0];
+ const rd=d=>({id:d.id,...d.data()});
+ const sortBy=(a,f)=>a.sort((x,y)=>String(f(y)).localeCompare(String(f(x))));
+ const listen=(coll,field,own,cb,fail)=>{
+  const ps=me.projects;
+  if(own){munsubs.push(onSnapshot(query(collection(db,coll),where("createdBy","==",u.uid)),sn=>cb(sn.docs.map(rd)),e=>{fail()}));return}
+  if(ps==null){munsubs.push(onSnapshot(query(collection(db,coll)),sn=>cb(sn.docs.map(rd)),e=>{fail()}));return}
+  if(!ps.length){cb([]);return}
+  const parts={},all=()=>[].concat(...Object.values(parts));
+  ps.forEach(p=>munsubs.push(onSnapshot(query(collection(db,coll),where(field,"==",p)),sn=>{parts[p]=sn.docs.map(rd);cb(all())},e=>{parts[p]=[];cb(all())})));
+ };
+ const on=id=>$(id).classList.contains("on");
+ const own=role==="supervisor";
+ listen("reports","proj",own,a=>{store=sortBy(a,r=>r.date);if(on("s-list"))renderList();if(on("s-dash"))renderDash();if(on("s-dept"))renderDept()},()=>{store=[]});
+ listen("checklists","proj",own,a=>{cks=sortBy(a,c=>c.date);if(on("s-files"))renderFiles();if(on("s-dash"))renderDash();if(on("s-dept"))renderDept()},()=>{cks=[]});
+ listen("bbs","info.proj",own,a=>{bbsL=sortBy(a,b=>(b.info||{}).date||"");if(on("s-files"))renderFiles();if(on("s-dash"))renderDash();if(on("s-dept"))renderDept()},()=>{bbsL=[]});
+ Object.keys(MOD).forEach(k=>{
+  const cb=a=>{M[k]=a;if(k==="projects")fillProj();if(on("s-dept")&&curDept===k)renderDept();if(on("s-dash"))renderDash()};
+  if(k==="projects")munsubs.push(onSnapshot(query(collection(db,MOD[k].coll)),sn=>cb(sn.docs.map(rd)),e=>{M[k]=[]}));
+  else listen(MOD[k].coll,"proj",false,cb,()=>{M[k]=[]});
+ });
+ if(["admin","engineer","siteadmin","billing"].includes(role))listen("bills","proj",false,a=>{billsL=sortBy(a,b=>b.date||"");if(on("s-dept"))renderDept();if(on("s-dash"))renderDash()},()=>{billsL=[]});
+ listen("observations","proj",false,a=>{obsL=sortBy(a,o=>o.date);if(on("s-dept"))renderDept();if(on("s-dash"))renderDash()},()=>{obsL=[]});
+ if(role==="admin")munsubs.push(onSnapshot(query(collection(db,"logs"),orderBy("at","desc"),limit(200)),snap=>{LG=snap.docs.map(rd);if(on("s-log"))renderLog()},e=>{LG=[]}));
+ if(role==="admin")munsubs.push(onSnapshot(collection(db,"users"),snap=>{U=snap.docs.map(d=>({id:d.id,...d.data()}));if($("s-team").classList.contains("on"))renderTeam()},e=>{U=[]}));
+ show("s-dash");
+});
+function renderList(){
+ const el=$("list");
+ if(!store.length){el.innerHTML='<div class="empty">No reports yet. Submit the first one from New report.</div>';return}
+ const f=$("xf").value,t=$("xt").value,st=$("rfs").value,sm={Pending:"submitted",Approved:"approved",Rejected:"rejected"};
+ const L=store.filter(r=>(!f||r.date>=f)&&(!t||r.date<=t)&&(st==="All"||(r.status||"submitted")===sm[st]));
+ if(!L.length){el.innerHTML='<div class="empty">No reports match this filter.</div>';return}
+ el.innerHTML=L.map(r=>'<div class="item" tabindex="0" data-id="'+esc(r.id)+'"><b>'+esc(r.proj||"Project")+" - "+esc(r.tower)+" / Floor "+esc(r.floor)+'</b><span>'+esc(r.date)+" | Workers "+esc(r.lab||0)+" | "+esc(r.sup)+'</span> <i class="badge st-'+esc(r.status||"submitted")+'">'+(ST[r.status]||"Pending")+'</i></div>').join("");
+ el.querySelectorAll(".item").forEach(n=>{const go=()=>openRep(n.dataset.id);n.onclick=go;n.onkeydown=e=>{if(e.key==="Enter")go()}});
+}
+function text(r){
+ let t=(co.name?co.name+"\n":"")+"Daily Progress Report\n"+r.date+" ("+r.shift+")\nProject: "+r.proj+"\nTower "+r.tower+", Floor "+r.floor+"\nSupervisor: "+r.sup+"\n\nToday’s work:\n";
+ r.work.forEach((w,i)=>{if(w.q||w.p)t+="- "+names[i]+": "+(w.q||0)+" "+units[i]+" ("+(w.p||0)+"%)\n"});
+ return t+labText(r)+"\nMaterials: "+r.mat+"\nIssues: "+r.iss+"\nTomorrow: "+r.nxt;
+}
+function openRep(id){
+ cur=store.find(r=>r.id===id);if(!cur)return;const r=cur;
+ const rows=r.work.map((w,i)=>"<tr><td>"+names[i]+"</td><td>"+esc(w.q||0)+" "+units[i]+"</td><td>"+esc(w.p||0)+"%</td></tr>").join("");
+ $("rep").innerHTML=brandHtml()+"<h2>Daily Progress Report</h2><p>"+esc(r.date)+" ("+esc(r.shift)+")</p><p><b>Project:</b> "+esc(r.proj)+" | <b>Tower:</b> "+esc(r.tower)+" | <b>Floor:</b> "+esc(r.floor)+"</p><p><b>Supervisor:</b> "+esc(r.sup)+"</p><table><tr><th>Work</th><th>Quantity</th><th>Percent</th></tr>"+rows+"</table>"+labHtml(r)+"<p><b>Materials:</b> "+esc(r.mat)+"</p><p><b>Issues:</b> "+esc(r.iss)+"</p><p><b>Tomorrow:</b> "+esc(r.nxt)+"</p><p><b>Status:</b> "+(ST[r.status]||"Pending")+(r.reviewedBy?" by "+esc(r.reviewedBy):"")+"</p>"+(r.reviewNote?"<p><b>Note:</b> "+esc(r.reviewNote)+"</p>":"");
+ $("wa").href="https://wa.me/?text="+encodeURIComponent(text(r));
+ $("del").style.display=me.role==="admin"?"block":"none";
+ $("rn").value="";
+ $("rv").style.display=((["engineer","siteadmin","admin"].includes(me.role))&&r.status==="submitted")?"block":"none";
+ $("rs").style.display=(r.status==="rejected"&&r.createdBy===me.uid)?"block":"none";
+ $("m2").textContent="";show("s-view");
+}
+$("save").onclick=async()=>{
+ const g=i=>$(i).value.trim();
+ if(!g("proj")||!g("sup")){err("m1","Enter the project name and supervisor name.");return}
+ if(!okProj(g("proj"))){err("m1",projMsg());return}
+ const slug=editId||[g("date"),g("proj"),g("tower"),g("floor"),g("shift")].join("_").replace(/[^A-Za-z0-9_-]/g,"-");
+ const L=getLabour();
+ const r={date:g("date"),shift:g("shift"),proj:g("proj"),tower:g("tower"),floor:g("floor"),sup:g("sup"),lab:String(tot(L)),con:L.map(x=>x.con).filter(Boolean).join(", "),labour:L,mat:g("mat"),iss:g("iss"),nxt:g("nxt"),
+  work:[0,1,2,3].map(i=>({q:g("w"+i),p:g("p"+i)})),status:"submitted",reviewNote:"",reviewedBy:"",createdBy:me.uid,createdAt:serverTimestamp()};
+ $("m1").style.color="";$("m1").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(doc(db,"reports",slug),r),new Promise(res=>setTimeout(res,4000))]);editId=null;
+  $("m1").textContent=navigator.onLine?"Report saved.":"Saved on this phone. It will upload when the network is back.";
+  ["floor","mat","iss","nxt","w0","w1","w2","w3","p0","p1","p2","p3"].forEach(i=>$(i).value="");resetLab();
+ }catch(e){err("m1","Not saved. This report may already exist for this date, or you do not have access.")}
+ setTimeout(()=>{$("m1").textContent=""},4000);
+};
+$("cp").onclick=()=>{
+ if(!cur)return;
+ try{navigator.clipboard.writeText(text(cur)).then(()=>{$("m2").textContent="Copied."},()=>{$("m2").textContent="Could not copy. Use the WhatsApp button."})}
+ catch(e){$("m2").textContent="Could not copy. Use the WhatsApp button."}
+};
+async function review(st){
+ if(!cur)return;
+ const patch={status:st,reviewedBy:me.name||"Reviewer",reviewNote:$("rn").value.trim()};
+ try{
+  await Promise.race([updateDoc(doc(db,"reports",cur.id),{...patch,reviewedAt:serverTimestamp()}),new Promise(res=>setTimeout(res,4000))]);
+  const i=store.findIndex(x=>x.id===cur.id);if(i>=0)Object.assign(store[i],patch);
+  openRep(cur.id);$("m2").textContent=st==="approved"?"Report approved.":"Report rejected.";
+ }catch(e){$("m2").textContent="Could not save. You may not have access."}
+}
+$("ap").onclick=()=>review("approved");
+$("rj").onclick=()=>review("rejected");
+$("rs").onclick=()=>{
+ if(!cur)return;const r=cur;
+ ["date","shift","proj","tower","floor","sup","mat","iss","nxt"].forEach(k=>{$(k).value=r[k]||""});
+ setLab(r.labour||(r.lab||r.con?[{con:r.con||"",other:r.lab||""}]:[]));
+ [0,1,2,3].forEach(i=>{$("w"+i).value=(r.work[i]||{}).q||"";$("p"+i).value=(r.work[i]||{}).p||""});
+ editId=r.id;show("s-new");$("m1").style.color="";$("m1").textContent="Editing a rejected report. Fix it and submit again.";
+};
+$("xl").onclick=()=>{
+ const f=$("xf").value,t=$("xt").value;
+ const rows=store.filter(r=>(!f||r.date>=f)&&(!t||r.date<=t)).slice().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+ if(!rows.length){err("m3","No reports in this date range.");return}
+ const num=v=>{const n=parseFloat(v);return isNaN(n)?"":n};
+ const data=rows.map(r=>{
+  const w=r.work||[];
+  const o={Date:r.date,Shift:r.shift,Project:r.proj,Tower:r.tower,Floor:r.floor,Supervisor:r.sup};
+  names.forEach((n,i)=>{o[n+" ("+units[i]+")"]=num((w[i]||{}).q);o[n+" %"]=num((w[i]||{}).p)});
+  Object.assign(o,{Workers:num(r.lab),Contractor:r.con,Carpenter:sumTr(r,"carp"),Mason:sumTr(r,"mason"),Helper:sumTr(r,"helper"),"Bar bender":sumTr(r,"bender"),Other:sumTr(r,"other"),Materials:r.mat,Issues:r.iss,Tomorrow:r.nxt,Status:ST[r.status]||"Pending","Reviewed by":r.reviewedBy||"","Review note":r.reviewNote||""});
+  return o;
+ });
+ const file="DPR_"+(f||"start")+"_to_"+(t||"today");
+ const keys=Object.keys(data[0]);
+ try{
+  const ws=XLSX.utils.json_to_sheet(data);
+  ws["!cols"]=keys.map(k=>({wch:Math.max(12,Math.min(28,k.length+4))}));
+  const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,"Reports");
+  const L2=[];rows.forEach(r=>(r.labour||[]).forEach(x=>L2.push({Date:r.date,Shift:r.shift,Project:r.proj,Tower:r.tower,Floor:r.floor,Contractor:x.con,Carpenter:num(x.carp),Mason:num(x.mason),Helper:num(x.helper),"Bar bender":num(x.bender),Other:num(x.other),Total:rowTot(x)})));
+  if(L2.length){const w2=XLSX.utils.json_to_sheet(L2);w2["!cols"]=Object.keys(L2[0]).map(k=>({wch:Math.max(12,k.length+4)}));XLSX.utils.book_append_sheet(wb,w2,"Labour by contractor")}
+  XLSX.writeFile(wb,file+".xlsx");
+ }catch(e){
+  const q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+  const csv="\ufeff"+[keys.map(q).join(",")].concat(data.map(o=>keys.map(k=>q(o[k])).join(","))).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download=file+".csv";document.body.appendChild(a);a.click();a.remove();
+ }
+ $("m3").style.color="";$("m3").textContent=rows.length+" report(s) downloaded.";
+};
+$("addcon").onclick=()=>addRow();
+$("labrows").addEventListener("input",upTot);
+resetLab();
+$("bn").onclick=()=>show("s-new");
+$("bf").onclick=()=>openChk("formwork");
+$("bs").onclick=()=>openChk("safety");
+$("cback").onclick=()=>openDept(curDept);
+$("cap").onclick=()=>reviewCk("approved");
+$("crj").onclick=()=>reviewCk("rejected");
+$("csave").onclick=async()=>{
+ const g=i=>$(i).value.trim();
+ if(!g("cproj")){err("m4","Enter the project name.");return}
+ if(!okProj(g("cproj"))){err("m4",projMsg());return}
+ const sel=[...document.querySelectorAll("#citems select")];
+ if(sel.some(x=>!x.value)){err("m4","Answer every item: OK, Not OK or N/A.");return}
+ const rm=[...document.querySelectorAll("#citems .cr")];
+ if(sel.some((x,i)=>x.value==="no"&&!rm[i].value.trim())){err("m4","Write a remark for every Not OK point.");return}
+ const items=sel.map((x,i)=>({t:CK[cType].items[+x.dataset.i],v:x.value,r:rm[i].value.trim()}));
+ let ref;
+ const data={type:cType,date:g("cdate"),proj:g("cproj"),tower:g("ctower"),floor:g("cfloor"),items,remarks:g("crem"),status:"submitted",reviewNote:"",reviewedBy:"",createdBy:me.uid,createdByName:me.name||"",createdAt:serverTimestamp()};
+ if(ckEdit&&curC&&curC.id===ckEdit){ref=doc(db,"checklists",ckEdit);data.createdBy=curC.createdBy;data.createdByName=curC.createdByName||"";delete data.createdAt}else ref=doc(collection(db,"checklists"));
+ $("m4").style.color="";$("m4").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(ref,data,{merge:true}),new Promise(res=>setTimeout(res,4000))]);ckEdit=null;
+  $("m4").textContent=navigator.onLine?"Checklist submitted.":"Saved on this phone. It will upload when the network is back.";
+  setTimeout(()=>{$("m4").textContent="";openDept(cType)},1200);
+ }catch(e){err("m4","Not saved. You may not have access.")}
+};
+function applyBrand(){
+ const n=co.name||"";
+ $("bname").textContent=n||"Daily Progress Report";
+ $("bsub").textContent=n?(co.tag||"Daily Progress Report"):"Aluminium formwork site";
+ const im=$("blogo");
+ if(co.logo){im.src=co.logo;im.style.display="block"}else{im.style.display="none";im.removeAttribute("src")}
+ document.title=n||"Daily Progress Report";
+ if(co.logo){let l=document.querySelector("link[rel=icon]");if(!l){l=document.createElement("link");l.rel="icon";document.head.appendChild(l)}l.href=co.logo}
+}
+function brandHtml(){
+ if(!co.logo&&!co.name)return "";
+ return '<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">'+(co.logo?'<img src="'+co.logo+'" alt="" style="height:40px;max-width:80px;object-fit:contain">':"")+'<b style="font-size:18px">'+esc(co.name||"")+"</b></div>";
+}
+function fitLogo(file){
+ return new Promise((res,rej)=>{
+  const fr=new FileReader();fr.onerror=rej;
+  fr.onload=()=>{
+   const im=new Image();im.onerror=rej;
+   im.onload=()=>{
+    const sc=Math.min(1,256/Math.max(im.width,im.height));
+    const c=document.createElement("canvas");c.width=Math.max(1,Math.round(im.width*sc));c.height=Math.max(1,Math.round(im.height*sc));
+    const x=c.getContext("2d");x.drawImage(im,0,0,c.width,c.height);
+    let out=c.toDataURL("image/png");
+    if(out.length>700000){x.globalCompositeOperation="destination-over";x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);out=c.toDataURL("image/jpeg",0.8)}
+    res(out);
+   };
+   im.src=fr.result;
+  };
+  fr.readAsDataURL(file);
+ });
+}
+function prevLogo(src){const p=$("coprev");if(src){p.src=src;p.style.display="block"}else{p.style.display="none";p.removeAttribute("src")}}
+onSnapshot(doc(db,"settings","company"),d=>{co=d.exists()?d.data():{};applyBrand()},()=>{});
+$("bset").onclick=()=>{$("coname").value=co.name||"";$("cotag").value=co.tag||"";$("codom").value=co.domain||"";newLogo=undefined;$("cologo").value="";prevLogo(co.logo);$("m6").textContent="";newHero=undefined;$("hfile").value="";$("m7").textContent="";if(hero){$("hprev").src=hero;$("hprev").style.display="block"}else{$("hprev").style.display="none"}show("s-set")};
+$("coback").onclick=()=>show("s-dash");
+$("cologo").onchange=async()=>{
+ const f=$("cologo").files[0];if(!f)return;
+ try{newLogo=await fitLogo(f);prevLogo(newLogo);$("m6").textContent=""}catch(e){err("m6","Could not read this image. Try a PNG or JPG file.")}
+};
+$("corm").onclick=()=>{newLogo="";prevLogo("");$("cologo").value=""};
+$("cosave").onclick=async()=>{
+ if(!me||me.role!=="admin"){err("m6","Only the admin can change company details.");return}
+ const data={name:$("coname").value.trim(),tag:$("cotag").value.trim(),domain:$("codom").value.trim().toLowerCase().replace(/^@/,""),logo:newLogo===undefined?(co.logo||""):newLogo,updatedBy:me.uid,updatedAt:serverTimestamp()};
+ $("m6").style.color="";$("m6").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(doc(db,"settings","company"),data),new Promise(res=>setTimeout(res,4000))]);
+  $("m6").textContent="Saved. The name and logo now show on the front page.";
+ }catch(e){err("m6","Not saved. Check your connection and your access.")}
+};
+const BS={Straight:{k:"A",d:0,p:"M30 60H270",t:[[150,48]]},"L Bar":{k:"AB",d:2,p:"M60 20V90H260",t:[[45,58],[160,108]]},"U Bar":{k:"ABC",d:4,p:"M60 20V90H240V20",t:[[45,58],[150,108],[256,58]]},Ring:{k:"AB",d:12,h:20,p:"M112 38L90 20V95H210V20H90L112 2",t:[[150,113],[73,62]]},Crank:{k:"ABCDE",d:4,p:"M20 90H80L120 40H180L220 90H280",t:[[50,108],[86,60],[150,30],[216,60],[250,108]]},Chair:{k:"ABCDE",d:8,p:"M20 95H80V30H220V95H280",t:[[50,113],[66,65],[150,20],[236,65],[250,113]]}};
+const BF=[["proj","Project"],["loc","Location / Floor"],["dwg","Drawing No."],["eng","Site Engineer"],["date","Date"]];
+const BH=["Member","Mark","Shape","Size (mm)","Dia","Qty","Cutting (mm)","Total length (m)","Weight (kg)"];
+const bsize=r=>(r.v||[]).join(r.shape==="Ring"?" × ":" + ");
+const bcells=r=>[r.member,r.mark,r.shape,bsize(r),r.dia,r.n,r.cut,(+r.len).toFixed(2),(+r.wt).toFixed(2)];
+const bvals=()=>[...$("bdims").querySelectorAll("input")].map(i=>+i.value||0);
+function bcalc(){const s=BS[$("bshape").value],v=bvals(),dia=+$("bdia").value,n=(+$("bnm").value)*(+$("bnb").value);let sm=v.reduce((a,b)=>a+b,0);if($("bshape").value==="Ring")sm*=2;const cut=sm+((s.h||0)-s.d)*dia,len=cut*n/1000,wt=len*dia*dia/162;return{ok:v.every(x=>x>0)&&n>0&&cut>0,v,dia,n,cut,len,wt}}
+function bdraw(){const s=BS[$("bshape").value],v=bvals();$("bpv").innerHTML='<path d="'+s.p+'"/>'+s.t.map((p,i)=>'<text x="'+p[0]+'" y="'+p[1]+'">'+s.k[i]+(v[i]?"="+v[i]:"")+"</text>").join("");const c=bcalc();$("blive").textContent=c.ok?"Cutting length "+c.cut+" mm, "+c.n+" bars, weight "+c.wt.toFixed(2)+" kg":"Enter all sizes in mm"}
+function bdims(){$("bdims").innerHTML=[...BS[$("bshape").value].k].map(k=>"<div><label>"+k+' (mm)</label><input type="number" min="0"></div>').join("");bdraw()}
+function brender(){
+ $("blist").innerHTML="<tr>"+BH.map(h=>"<th>"+h+"</th>").join("")+'<th class="no"></th></tr>'+B.rows.map((r,i)=>"<tr>"+bcells(r).map(c=>"<td>"+esc(c)+"</td>").join("")+'<td class="no"><button class="btn line" style="padding:4px 8px" data-i="'+i+'" type="button">Delete</button></td></tr>').join("");
+ const m={};let t=0;B.rows.forEach(r=>{m[r.dia]=m[r.dia]||[0,0];m[r.dia][0]+=r.len;m[r.dia][1]+=r.wt;t+=r.wt});
+ $("bsum").innerHTML="<tr><th>Dia (mm)</th><th>Length (m)</th><th>Weight (kg)</th></tr>"+Object.keys(m).sort((a,b)=>a-b).map(d=>"<tr><td>"+d+"</td><td>"+m[d][0].toFixed(2)+"</td><td>"+m[d][1].toFixed(2)+"</td></tr>").join("")+"<tr><th>Total</th><th></th><th>"+t.toFixed(2)+"</th></tr>";
+ return t;
+}
+BF.forEach(([k,l])=>{const d=document.createElement("div");d.innerHTML="<label>"+l+"</label>";const i=document.createElement("input");if(k==="date")i.type="date";if(k==="proj")i.setAttribute("list","projdl");i.id="bi_"+k;i.oninput=()=>{B.info[k]=i.value};d.append(i);$("binfo").append(d)});
+Object.keys(BS).forEach(n=>$("bshape").add(new Option(n)));
+[6,8,10,12,16,20,25,28,32,36,40].forEach(d=>$("bdia").add(new Option(d)));
+function bfill(){BF.forEach(([k])=>{$("bi_"+k).value=B.info[k]||""});$("bbrand").innerHTML=brandHtml();$("bmsg").textContent="";brender();show("s-bbs")}
+function newBbs(){B={id:null,info:{date:today(),eng:(me&&me.name)||"",proj:(me&&me.projects&&me.projects.length===1)?me.projects[0]:""},rows:[]};bfill()}
+function openBbs(id){const b=bbsL.find(x=>x.id===id);if(!b)return;B={id:b.id,info:{...(b.info||{})},rows:(b.rows||[]).map(r=>({...r})),by:b.createdBy,byName:b.createdByName};bfill()}
+$("bshape").onchange=bdims;["bdia","bnm","bnb","bdims"].forEach(i=>$(i).oninput=bdraw);
+$("badd").onclick=()=>{const c=bcalc();if(!c.ok){$("blive").textContent="Not added: enter all sizes and quantities correctly";return}const {ok,...rest}=c;B.rows.push({...rest,member:$("bm").value,mark:$("bk").value,shape:$("bshape").value});brender()};
+$("blist").onclick=e=>{const i=e.target.dataset.i;if(i!=null){B.rows.splice(i,1);brender()}};
+$("bb").onclick=newBbs;$("bnew").onclick=newBbs;$("bback").onclick=()=>openDept("bbs");
+$("bpdf").onclick=()=>{$("bmsg").style.color="";$("bmsg").textContent="In the print window choose Save as PDF.";window.print()};
+$("bsave").onclick=async()=>{
+ if(!B.rows.length){err("bmsg","Add at least one bar first.");return}
+ if(!okProj((B.info.proj||"").trim())){err("bmsg",projMsg());return}
+ const total=brender();
+ const ref=B.id?doc(db,"bbs",B.id):doc(collection(db,"bbs"));
+ const data={info:B.info,rows:B.rows,totalKg:total,createdBy:B.by||me.uid,createdByName:B.byName||me.name||"",updatedAt:serverTimestamp()};
+ if(!B.id)data.createdAt=serverTimestamp();
+ $("bmsg").style.color="";$("bmsg").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(ref,data,{merge:true}),new Promise(res=>setTimeout(res,4000))]);
+  B.id=ref.id;B.by=data.createdBy;B.byName=data.createdByName;
+  $("bmsg").textContent=navigator.onLine?"Schedule saved. It shows on the dashboard.":"Saved on this phone. It will upload when the network is back.";
+ }catch(e){err("bmsg","Not saved. You may not have access.")}
+};
+$("bxl").onclick=()=>{
+ if(!B.rows.length){err("bmsg","Nothing to download yet.");return}
+ const t=brender(),sm={};B.rows.forEach(r=>{sm[r.dia]=sm[r.dia]||[0,0];sm[r.dia][0]+=r.len;sm[r.dia][1]+=r.wt});
+ const aoa=[[co.name||"Company name"],["Bar Bending Schedule"],...BF.map(([k,l])=>[l,B.info[k]||""]),[],BH,...B.rows.map(bcells),[],["Steel summary by diameter"],["Dia (mm)","Length (m)","Weight (kg)"],...Object.keys(sm).sort((a,b)=>a-b).map(d=>[+d,+sm[d][0].toFixed(2),+sm[d][1].toFixed(2)]),["Total","",+t.toFixed(2)]];
+ const file="BBS_"+(B.info.proj||"project").replace(/[^A-Za-z0-9]+/g,"_")+"_"+(B.info.date||today());
+ try{
+  const ws=XLSX.utils.aoa_to_sheet(aoa);ws["!cols"]=BH.map((h,i)=>({wch:i<4?18:14}));
+  const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,"BBS");XLSX.writeFile(wb,file+".xlsx");
+ }catch(e){
+  const q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+  const csv="\ufeff"+aoa.map(r=>r.map(q).join(",")).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download=file+".csv";document.body.appendChild(a);a.click();a.remove();
+ }
+ $("bmsg").style.color="";$("bmsg").textContent="Excel file downloaded.";
+};
+bdims();
+const MOD={
+ projects:{coll:"projects",icon:"🏢",title:"Projects and sites",single:"project",can:r=>r==="admin"||r==="engineer",
+  fields:[["name","Project name","text",1],["site","Site / location","text"],["towers","Towers (comma separated)","text"],["status","Status","select",0,["Active","Completed"]]]},
+ stock:{coll:"stock",icon:"📦",title:"Stock (inward / outward)",single:"stock entry",can:r=>["supervisor","engineer","siteadmin","admin"].includes(r),
+  fields:[["date","Date","date",1],["proj","Project","proj",1],["type","Type","select",1,["Inward","Outward"]],["item","Item","item",1],["qty","Quantity","number",1],["unit","Unit (kg, bags, nos)","text",1],["ref","Challan / supplier / issued to","text"],["note","Note","text"]]},
+ cast:{coll:"castlog",icon:"🏗",title:"Casting and stripping log",single:"casting record",can:r=>["supervisor","engineer","siteadmin","admin","quality"].includes(r),
+  fields:[["proj","Project","proj",1],["tower","Tower","text"],["floor","Floor","text",1],["elem","Element","select",0,["Slab","Wall","Column","Beam","Staircase","Other"]],["grade","Concrete grade","text"],["vol","Volume (m³)","number"],["cdate","Casting date","date",1],["sdate","Stripping date","date"],["c7","7-day cube result (MPa)","number"],["c28","28-day cube result (MPa)","number"],["note","Note","text"]]},
+ draw:{coll:"drawings",icon:"📚",title:"Drawing list",single:"drawing",can:r=>r==="admin"||r==="engineer",
+  fields:[["proj","Project","proj",1],["no","Drawing number","text",1],["title","Title","text",1],["disc","Discipline","select",0,["Architectural","Structural","MEP","Formwork layout","Other"]],["rev","Revision","text"],["date","Date","date"],["status","Status","select",0,["Current","Superseded"]],["link","File link (Google Drive etc.)","text"],["note","Note","text"]]}
+};
+const nk=v=>String(v||"").trim().toLowerCase();
+const addD=(d,n)=>{const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+const cubes=r=>r.cdate?[[7,r.c7],[28,r.c28]].map(([d,v])=>({d,due:addD(r.cdate,d),res:v})):[];
+const noRes=v=>v===""||v==null;
+const cubeTodoAll=()=>{const t=today(),o=[];M.cast.forEach(r=>cubes(r).forEach(c=>{if(noRes(c.res)&&c.due<=t)o.push({r,...c})}));return o};
+const stockBal=(p,it,ex)=>M.stock.reduce((a,r)=>(r.id===ex||nk(r.proj)!==nk(p)||nk(r.item)!==nk(it))?a:a+(r.type==="Outward"?-1:1)*(+r.qty||0),0);
+function fillProj(){const names=(me&&me.projects)?me.projects:M.projects.filter(p=>p.status!=="Completed").map(p=>p.name);$("projdl").innerHTML=names.map(n=>'<option value="'+esc(n)+'">').join("")}
+const okProj=p=>!me||me.projects==null||me.projects.includes(p);
+const projMsg=()=>"Choose one of your projects: "+((me&&me.projects)||[]).join(", ");
+function modRow(t,r){
+ const o=(b,s,bg)=>'<div class="item" tabindex="0" data-k="m" data-t="'+t+'" data-id="'+esc(r.id)+'"><b>'+b+"</b><span>"+s+"</span>"+(bg?' <i class="badge st-'+bg[0]+'">'+esc(bg[1])+"</i>":"")+"</div>";
+ if(t==="projects")return o(esc(r.name),esc(r.site||"")+" | "+esc(r.towers||""),[r.status==="Completed"?"submitted":"approved",r.status||"Active"]);
+ if(t==="stock")return o(esc(r.type)+" - "+esc(r.item)+" "+esc(r.qty)+" "+esc(r.unit),esc(r.date)+" | "+esc(r.proj)+" | "+esc(r.ref||""),[r.type==="Outward"?"submitted":"approved",r.type]);
+ if(t==="cast"){const cb=cubes(r).map(c=>c.d+"d: "+(noRes(c.res)?"due "+c.due:c.res+" MPa")).join(" | ");return o(esc(r.proj)+" "+esc(r.tower||"")+" / "+esc(r.floor)+" "+esc(r.elem||""),"Cast "+esc(r.cdate)+" | Strip "+esc(r.sdate||"-")+" | "+esc(cb))}
+ return o(esc(r.no)+" - "+esc(r.title),esc(r.proj)+" | Rev "+esc(r.rev||"-")+" | "+esc(r.disc||""),[r.status==="Superseded"?"rejected":"approved",r.status||"Current"]);
+}
+function renderMod(t,cd){
+ const m=MOD[t],L=M[t].slice(),td=today();
+ $("dt").textContent=m.icon+" "+m.title;
+ $("dnew").textContent="+ New "+m.single;$("dnew").style.display=m.can(me.role)?"block":"none";
+ let cards="",ph="",pend="",lh="All records",rows=null;
+ if(t==="projects"){cards=cd(L.length,"Projects")+cd(L.filter(r=>r.status!=="Completed").length,"Active");$("dph").style.display="none";lh="Projects";L.sort((x,y)=>String(x.name).localeCompare(String(y.name)))}
+ else if(t==="stock"){
+  const g={};L.forEach(r=>{const k=nk(r.proj)+"|"+nk(r.item);g[k]=g[k]||{p:r.proj,i:r.item,u:r.unit,a:0,o:0};g[k][r.type==="Outward"?"o":"a"]+=(+r.qty||0)});
+  const G=Object.values(g).sort((x,y)=>String(x.p+x.i).localeCompare(String(y.p+y.i)));
+  cards=cd(L.length,"Entries")+cd(G.length,"Items tracked")+cd(L.filter(r=>r.date===td).length,"Entries today");
+  ph="Stock balance";
+  pend=G.length?'<div class="bsc"><table class="bt"><tr><th>Project</th><th>Item</th><th>In</th><th>Out</th><th>Balance</th></tr>'+G.map(x=>"<tr><td>"+esc(x.p)+"</td><td>"+esc(x.i)+"</td><td>"+x.a+"</td><td>"+x.o+'</td><td style="font-weight:700;color:'+(x.a-x.o<0?"#c0392b":"inherit")+'">'+(x.a-x.o)+" "+esc(x.u)+"</td></tr>").join("")+"</table></div>":'<div class="empty">No stock entries yet.</div>';
+  lh="Entries (latest first)";L.sort((x,y)=>String(y.date).localeCompare(String(x.date)));
+ }else if(t==="cast"){
+  const due=cubeTodoAll();
+  cards=cd(L.length,"Records")+cd(due.length,"Cube tests due")+cd(L.filter(r=>!r.sdate).length,"Stripping not recorded");
+  ph="Cube tests due";
+  pend=due.length?due.map(c=>'<div class="item" tabindex="0" data-k="m" data-t="cast" data-id="'+esc(c.r.id)+'"><b>'+c.d+"-day cube: "+esc(c.r.proj)+" "+esc(c.r.tower||"")+" / "+esc(c.r.floor)+"</b><span>Due "+esc(c.due)+" | tap to enter the result</span></div>").join(""):'<div class="empty">No cube tests are due.</div>';
+  lh="All casting records";L.sort((x,y)=>String(y.cdate).localeCompare(String(x.cdate)));
+ }else if(t==="draw"){
+  const q=nk(dq);
+  cards=cd(L.length,"Drawings")+cd(L.filter(r=>r.status!=="Superseded").length,"Current")+cd(L.filter(r=>r.status==="Superseded").length,"Superseded");
+  $("dph").style.display="none";$("dsearch").style.display="block";lh="Drawings";
+  L.sort((x,y)=>String(x.proj+x.no).localeCompare(String(y.proj+y.no)));
+  rows=L.filter(r=>!q||nk([r.no,r.title,r.proj,r.disc].join(" ")).includes(q));
+ }
+ rows=rows||L;
+ $("dcards").innerHTML=cards;$("dph").textContent=ph||$("dph").textContent;$("dpend").innerHTML=pend;$("dlh").textContent=lh;
+ $("dlist").innerHTML=rows.length?rows.map(r=>modRow(t,r)).join(""):'<div class="empty">No records yet.</div>';
+ bindItems("#dpend .item,#dlist .item");
+}
+function openMod(t,id){
+ mT=t;mId=id||null;curDept=t;
+ const m=MOD[t],r=id?M[t].find(x=>x.id===id):null;mR=r;
+ const canE=r&&t==="stock"?(me.role==="admin"||me.role==="engineer"||me.role==="siteadmin"):m.can(me.role);
+ $("mt").textContent=(r?"Edit ":"New ")+m.single;
+ $("mf").innerHTML=m.fields.map(([k,l,ty,rq,op])=>{
+  const v=r?(r[k]==null?"":r[k]):((k==="date"||k==="cdate")?today():(ty==="proj"&&me.projects&&me.projects.length===1?me.projects[0]:""));
+  let h='<label for="mf_'+k+'">'+l+(rq?" *":"")+"</label>";
+  if(ty==="select")h+='<select id="mf_'+k+'">'+op.map(o=>"<option"+(String(v)===o?" selected":"")+">"+o+"</option>").join("")+"</select>";
+  else h+='<input id="mf_'+k+'" '+(ty==="number"?'type="number" inputmode="decimal" step="any"':ty==="date"?'type="date"':'type="text"')+(ty==="proj"?' list="projdl"':ty==="item"?' list="itemdl"':"")+' value="'+esc(v)+'">';
+  return h;
+ }).join("")+((t==="draw"&&r&&/^https?:\/\//.test(r.link||""))?'<a class="btn line" style="text-decoration:none;text-align:center;margin-top:12px" target="_blank" rel="noopener" href="'+esc(r.link)+'">Open drawing file</a>':"");
+ if(!canE)document.querySelectorAll("#mf input,#mf select").forEach(x=>x.disabled=true);
+ $("msave").style.display=canE?"block":"none";
+ $("mdel").style.display=(r&&me.role==="admin")?"block":"none";$("mdel").textContent="Delete this record";$("mdel").dataset.ask="0";
+ $("mm").style.color="";$("mm").textContent=canE?"":"You can view this record but not change it.";
+ show("s-mod");
+}
+$("msave").onclick=async()=>{
+ const m=MOD[mT],g=k=>$("mf_"+k).value.trim();
+ for(const [k,l,ty,rq] of m.fields){if(rq&&!g(k)){err("mm","Fill in: "+l);return}}
+ const pf=m.fields.find(f=>f[2]==="proj");if(pf&&!okProj(g(pf[0]))){err("mm",projMsg());return}
+ const data={};m.fields.forEach(([k,l,ty])=>{data[k]=ty==="number"?(g(k)===""?"":+g(k)):g(k)});
+ if(mT==="stock"){
+  if(!(data.qty>0)){err("mm","Quantity must be more than zero.");return}
+  if(data.type==="Outward"){const b=stockBal(data.proj,data.item,mId);if(data.qty>b){err("mm","Outward quantity ("+data.qty+") is more than the stock balance ("+b+").");return}}
+ }
+ const ref=mId?doc(db,m.coll,mId):doc(collection(db,m.coll));
+ data.createdBy=mR?mR.createdBy:me.uid;data.createdByName=mR?(mR.createdByName||""):(me.name||"");data.updatedAt=serverTimestamp();
+ if(!mId)data.createdAt=serverTimestamp();
+ $("mm").style.color="";$("mm").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(ref,data,{merge:true}),new Promise(res=>setTimeout(res,4000))]);
+  $("mm").textContent=navigator.onLine?"Saved.":"Saved on this phone. It will upload when the network is back.";
+  const t=mT;setTimeout(()=>openDept(t),900);
+ }catch(e){err("mm","Not saved. You may not have access.")}
+};
+$("mdel").onclick=async()=>{
+ if(!mId)return;
+ if($("mdel").dataset.ask!=="1"){$("mdel").dataset.ask="1";$("mdel").textContent="Tap again to delete";return}
+ try{await deleteDoc(doc(db,MOD[mT].coll,mId));openDept(mT)}catch(e){err("mm","Only the admin can delete this record.")}
+};
+$("mback").onclick=()=>openDept(mT);
+$("dsearch").oninput=()=>{dq=$("dsearch").value;renderDept()};
+$("crw").onclick=()=>{
+ if(!curC)return;const c=curC;
+ openChk(c.type);ckEdit=c.id;
+ $("cdate").value=c.date||"";$("cproj").value=c.proj||"";$("ctower").value=c.tower||"";$("cfloor").value=c.floor||"";$("crem").value=c.remarks||"";
+ const sel=[...document.querySelectorAll("#citems select")],rm=[...document.querySelectorAll("#citems .cr")];
+ (c.items||[]).forEach((it,i)=>{if(sel[i]){sel[i].value=it.v||"";if(it.v==="no")sel[i].style.borderColor="#c0392b";rm[i].value=it.r||""}});
+ $("m4").style.color="#c0392b";$("m4").textContent="Rejected"+(c.reviewNote?": "+c.reviewNote:"")+". Fix the points and submit again.";
+};
+function applyHero(){const h=$("hero");if(hero){$("heroimg").src=hero;h.style.display="block"}else{h.style.display="none";$("heroimg").removeAttribute("src")}}
+function fitPic(file,maxW,q){
+ return new Promise((res,rej)=>{
+  const fr=new FileReader();fr.onerror=rej;
+  fr.onload=()=>{
+   const im=new Image();im.onerror=rej;
+   im.onload=()=>{
+    const sc=Math.min(1,maxW/im.width),c=document.createElement("canvas");
+    c.width=Math.max(1,Math.round(im.width*sc));c.height=Math.max(1,Math.round(im.height*sc));
+    const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);
+    res(c.toDataURL("image/jpeg",q));
+   };
+   im.src=fr.result;
+  };
+  fr.readAsDataURL(file);
+ });
+}
+async function makeHero(file){for(const [w,q] of [[1100,0.78],[900,0.7],[700,0.65]]){const d=await fitPic(file,w,q);if(d.length<850000)return d}throw new Error("big")}
+onSnapshot(doc(db,"settings","hero"),d=>{hero=d.exists()?(d.data().img||""):"";applyHero()},()=>{});
+$("hfile").onchange=async()=>{
+ const f=$("hfile").files[0];if(!f)return;
+ try{newHero=await makeHero(f);$("hprev").src=newHero;$("hprev").style.display="block";$("m7").textContent=""}catch(e){err("m7","Could not read this picture. Try a JPG or PNG file.")}
+};
+$("hsave").onclick=async()=>{
+ if(!me||me.role!=="admin"){err("m7","Only the admin can change the dashboard picture.");return}
+ if(newHero===undefined){err("m7","Choose a picture first.");return}
+ $("m7").style.color="";$("m7").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(doc(db,"settings","hero"),{img:newHero,updatedBy:me.uid,updatedAt:serverTimestamp()}),new Promise(res=>setTimeout(res,4000))]);
+  $("m7").textContent="Saved. The picture now shows on the dashboard.";newHero=undefined;
+ }catch(e){err("m7","Not saved. Check your connection and your access.")}
+};
+$("hrm").onclick=async()=>{
+ if(!me||me.role!=="admin"){err("m7","Only the admin can change the dashboard picture.");return}
+ try{await setDoc(doc(db,"settings","hero"),{img:"",updatedBy:me.uid,updatedAt:serverTimestamp()});newHero=undefined;$("hfile").value="";$("hprev").style.display="none";$("m7").style.color="";$("m7").textContent="Picture removed."}catch(e){err("m7","Not removed. Check your access.")}
+};
+const BR=["supervisor","engineer","siteadmin","safety","quality","billing","admin"];
+function roleOptions(sel){return BR.map(r=>'<option value="b:'+r+'"'+(sel==="b:"+r?" selected":"")+">"+RL[r]+(r==="admin"?" (full access)":"")+"</option>").join("")+CR.map(c=>'<option value="c:'+esc(c.key)+'"'+(sel==="c:"+c.key?" selected":"")+">"+esc(c.label)+" (works like "+RL[c.base]+")</option>").join("")}
+const rsel=()=>{const v=$("tf_role").value;if(v.indexOf("c:")===0){const c=CR.find(x=>x.key===v.slice(2));return c?{role:c.base,roleLabel:c.label}:{role:"supervisor",roleLabel:""}}return{role:v.slice(2),roleLabel:""}};
+onSnapshot(doc(db,"settings","roles"),d=>{CR=d.exists()?(d.data().list||[]):[];if($("s-team").classList.contains("on"))renderTeam();if($("s-roles").classList.contains("on"))renderRoles()},()=>{});
+function renderRoles(){
+ $("rl_base").innerHTML=BR.filter(r=>r!=="admin").map(r=>'<option value="'+r+'">'+RL[r]+"</option>").join("");
+ $("rl_list").innerHTML=CR.length?CR.map((c,i)=>'<div class="item" style="cursor:default"><b>'+esc(c.label)+"</b><span>Works like "+esc(RL[c.base])+'</span><button class="btn line" data-i="'+i+'" type="button" style="margin-top:8px;padding:6px">Remove</button></div>').join(""):'<div class="empty">No custom roles yet.</div>';
+}
+async function saveRoles(msg){
+ try{await setDoc(doc(db,"settings","roles"),{list:CR,updatedBy:me.uid,updatedAt:serverTimestamp()});$("rl_msg").style.color="";$("rl_msg").textContent=msg}catch(e){err("rl_msg","Not saved. Only HOD admin can change roles.")}
+}
+$("tfilt").onchange=()=>renderTeam();
+$("troles").onclick=()=>{$("rl_msg").textContent="";renderRoles();show("s-roles")};
+$("rl_back").onclick=()=>openTeam();
+$("rl_add").onclick=async()=>{
+ const label=$("rl_name").value.trim(),base=$("rl_base").value;
+ if(!label){err("rl_msg","Write the role name.");return}
+ const key=nk(label).replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||("role"+(CR.length+1));
+ if(CR.some(c=>c.key===key||nk(c.label)===nk(label))||BR.some(r=>nk(RL[r])===nk(label))){err("rl_msg","This role name already exists.");return}
+ CR=CR.concat([{key,label,base}]);$("rl_name").value="";renderRoles();
+ await saveRoles("Role added. It now shows in the role list and the filter.");logAct("Role added",label+" (works like "+RL[base]+")","");
+};
+$("rl_list").onclick=async e=>{const i=e.target.dataset.i;if(i==null)return;const c=CR[+i];CR=CR.filter((x,k)=>k!==+i);renderRoles();await saveRoles("Role removed. People who already have it keep their label.");logAct("Role removed",c?c.label:"","")};
+
+const inr=v=>"₹"+Number(v||0).toLocaleString("en-IN",{maximumFractionDigits:2});
+const BILL_KEYS=["status","verifiedBy","verifyNote","approvedBy","approveNote","rejectBy","rejectNote","paidOn","paidRef","paidBy","updatedAt"];
+const canBillCreate=()=>me&&["engineer","siteadmin","admin"].includes(me.role);
+function billAction(b){
+ if(!me)return false;
+ if(b.status==="Submitted")return me.role==="billing"||me.role==="admin";
+ if(b.status==="Verified")return me.role==="admin";
+ if(b.status==="Approved")return me.role==="billing"||me.role==="admin";
+ if(b.status==="Rejected")return b.createdBy===me.uid;
+ return false;
+}
+const billBadge=b=>({Submitted:"submitted",Verified:"submitted",Approved:"approved",Paid:"approved",Rejected:"rejected"}[b.status]||"submitted");
+const billRow=b=>'<div class="item" tabindex="0" data-k="bl" data-id="'+esc(b.id)+'"><b>'+esc(b.no||"Bill")+" - "+esc(b.contractor||"")+"</b><span>"+esc(b.date||"")+" | "+esc(b.proj||"")+" | "+inr(b.net)+'</span> <i class="badge st-'+billBadge(b)+'">'+esc(b.status)+"</i></div>";
+function renderBills(cd){
+ $("dt").textContent="💰 Billing";
+ const L=billsL,sm=s2=>L.filter(b=>b.status===s2),amt=a=>a.reduce((x,b)=>x+(+b.net||0),0);
+ $("dcards").innerHTML=cd(L.length,"Bills")+cd(sm("Submitted").length,"To verify")+cd(sm("Verified").length,"To approve (HOD)")+cd(inr(amt(sm("Approved"))),"Approved, unpaid")+cd(inr(amt(sm("Paid"))),"Paid")+cd(inr(amt(L.filter(b=>b.status!=="Rejected"))),"Total billed");
+ $("dnew").style.display=canBillCreate()?"block":"none";$("dnew").textContent="+ New bill";
+ const act=L.filter(billAction);
+ $("dph").textContent="Needs your action";$("dpend").innerHTML=act.length?act.map(billRow).join(""):'<div class="empty">Nothing is waiting for you.</div>';
+ $("dlh").textContent="All bills";$("dlist").innerHTML=L.length?L.map(billRow).join(""):'<div class="empty">No bills yet.</div>';
+ $("dsum").innerHTML=billSummaryHtml(L)+billBackupHtml();
+ bindItems("#dpend .item,#dlist .item");
+}
+let bEdit=null,bCur=null;
+function addBillRow(v){
+ v=v||{};const d=document.createElement("div");d.className="lr";
+ d.innerHTML='<label>Description of work</label><input class="bd" value="'+esc(v.d||"")+'"><div class="g"><div><label>Unit</label><input class="bu" value="'+esc(v.u||"")+'" placeholder="m2, kg, nos"></div><div><label>Quantity</label><input class="bq" type="number" step="any" value="'+esc(v.q||"")+'"></div><div><label>Rate (₹)</label><input class="br" type="number" step="any" value="'+esc(v.r||"")+'"></div><div><label>Amount</label><div class="ba" style="font-weight:700;padding:10px 0">₹0</div></div></div>'+($("bf_items").children.length?'<button type="button" class="btn line rm" style="margin-top:8px;padding:8px">Remove item</button>':"");
+ $("bf_items").appendChild(d);const b=d.querySelector(".rm");if(b)b.onclick=()=>{d.remove();billCalc()};
+}
+function billCalc(){
+ const items=[...document.querySelectorAll("#bf_items .lr")].map(d=>{const q=parseFloat(d.querySelector(".bq").value)||0,r=parseFloat(d.querySelector(".br").value)||0;d.querySelector(".ba").textContent=inr(q*r);return{d:d.querySelector(".bd").value.trim(),u:d.querySelector(".bu").value.trim(),q:d.querySelector(".bq").value,r:d.querySelector(".br").value}}).filter(x=>x.d||x.q||x.r);
+ const gross=items.reduce((a,x)=>a+(parseFloat(x.q)||0)*(parseFloat(x.r)||0),0);
+ const gp=parseFloat($("bf_gst").value)||0,rp=parseFloat($("bf_ret").value)||0,adv=parseFloat($("bf_adv").value)||0,oth=parseFloat($("bf_oth").value)||0;
+ const gst=gross*gp/100,ret=gross*rp/100,net=gross+gst-ret-adv-oth;
+ $("bf_tot").innerHTML="Gross: "+inr(gross)+"<br>GST: "+inr(gst)+"<br>Retention: -"+inr(ret)+"<br>Advance and other: -"+inr(adv+oth)+'<br><span style="font-size:18px">Net payable: '+inr(net)+"</span>";
+ return{items,gross,gstPct:gp,gst,retPct:rp,ret,adv,oth,net};
+}
+const nextBill=()=>{let m=0;billsL.forEach(b=>{const x=/^BILL-(\d+)$/.exec(b.no||"");if(x)m=Math.max(m,+x[1])});return "BILL-"+String(m+1).padStart(4,"0")};
+function openBillForm(b){
+ curDept="bills";bEdit=b?b.id:null;
+ $("bft").textContent=b?"Edit and resubmit bill":"New bill";$("bf_msg").textContent="";
+ $("bf_no").value=b?b.no||"":nextBill();$("bf_date").value=b?b.date||today():today();
+ $("bf_proj").value=b?b.proj||"":((me.projects&&me.projects.length===1)?me.projects[0]:"");
+ $("bf_con").value=b?b.contractor||"":"";$("bf_type").value=b?b.type||"Running bill":"Running bill";
+ $("bf_from").value=b?b.from||"":"";$("bf_to").value=b?b.to||"":"";
+ $("bf_gst").value=b?b.gstPct:0;$("bf_ret").value=b?b.retPct:5;$("bf_adv").value=b&&b.adv?b.adv:"";$("bf_oth").value=b&&b.oth?b.oth:"";$("bf_note").value=b?b.note||"":"";
+ $("bf_items").innerHTML="";(b&&b.items&&b.items.length?b.items:[{}]).forEach(addBillRow);billCalc();
+ show("s-bform");
+}
+$("bf_add").onclick=()=>addBillRow();
+$("s-bform").addEventListener("input",billCalc);
+$("bf_back").onclick=()=>openDept("bills");
+$("bf_save").onclick=async()=>{
+ const c=billCalc(),g=i=>$("bf_"+i).value.trim();
+ if(!g("proj")||!g("con")){err("bf_msg","Fill in the project and the contractor.");return}
+ if(!okProj(g("proj"))){err("bf_msg",projMsg());return}
+ if(!c.items.length||c.gross<=0){err("bf_msg","Add at least one work item with quantity and rate.");return}
+ const data={no:g("no")||nextBill(),date:g("date"),proj:g("proj"),contractor:g("con"),type:g("type"),from:g("from"),to:g("to"),items:c.items,gross:c.gross,gstPct:c.gstPct,gst:c.gst,retPct:c.retPct,ret:c.ret,adv:c.adv,oth:c.oth,net:c.net,note:g("note"),status:"Submitted",verifyNote:"",rejectNote:"",updatedAt:serverTimestamp()};
+ let ref;
+ if(bEdit&&bCur&&bCur.id===bEdit){ref=doc(db,"bills",bEdit);data.createdBy=bCur.createdBy;data.createdByName=bCur.createdByName||""}
+ else{ref=doc(collection(db,"bills"));data.createdBy=me.uid;data.createdByName=me.name||"";data.createdAt=serverTimestamp()}
+ $("bf_msg").style.color="";$("bf_msg").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(ref,data,{merge:true}),new Promise(res=>setTimeout(res,4000))]);
+  logAct(bEdit?"Bill resubmitted":"Bill submitted","Bill "+data.no+" - "+data.contractor+" "+inr(data.net),data.proj);
+  $("bf_msg").textContent=navigator.onLine?"Bill submitted.":"Saved on this phone. It will upload when the network is back.";bEdit=null;
+  setTimeout(()=>openDept("bills"),900);
+ }catch(e){err("bf_msg","Not saved. You may not have access.")}
+};
+function billPrintHtml(b){
+ const rows=(b.items||[]).map((x,i)=>"<tr><td>"+(i+1)+'</td><td style="text-align:left">'+esc(x.d)+"</td><td>"+esc(x.u)+"</td><td>"+esc(x.q)+"</td><td>"+esc(x.r)+"</td><td>"+inr((parseFloat(x.q)||0)*(parseFloat(x.r)||0))+"</td></tr>").join("");
+ return '<div class="pa4">'+brandHtml()+"<h2>"+esc(b.type||"Bill")+"</h2>"+'<table class="bt" style="margin-bottom:10px"><tr><th style="width:18%">Bill no.</th><td>'+esc(b.no)+'</td><th style="width:18%">Date</th><td>'+esc(b.date)+"</td></tr><tr><th>Project</th><td>"+esc(b.proj)+"</td><th>Contractor</th><td>"+esc(b.contractor)+"</td></tr><tr><th>Period</th><td>"+esc(b.from||"-")+" to "+esc(b.to||"-")+"</td><th>Status</th><td>"+esc(b.status)+'</td></tr></table><table class="bt"><tr><th>Sl</th><th>Description of work</th><th>Unit</th><th>Qty</th><th>Rate</th><th>Amount</th></tr>'+rows+'</table><table class="bt" style="margin-top:10px;width:60%;margin-left:auto"><tr><td style="text-align:left">Gross amount</td><td>'+inr(b.gross)+'</td></tr><tr><td style="text-align:left">GST ('+esc(b.gstPct||0)+'%)</td><td>'+inr(b.gst)+'</td></tr><tr><td style="text-align:left">Retention ('+esc(b.retPct||0)+'%)</td><td>-'+inr(b.ret)+'</td></tr><tr><td style="text-align:left">Advance recovery</td><td>-'+inr(b.adv)+'</td></tr><tr><td style="text-align:left">Other deduction</td><td>-'+inr(b.oth)+'</td></tr><tr><th style="text-align:left">Net payable</th><th>'+inr(b.net)+"</th></tr></table>"+(b.note?"<p><b>Note:</b> "+esc(b.note)+"</p>":"")+'<div class="sig"><div>Prepared by<br><small>'+esc(b.createdByName||"")+"</small></div><div>Verified by (Billing)<br><small>"+esc(b.verifiedBy||"")+"</small></div><div>Approved by (HOD)<br><small>"+esc(b.approvedBy||"")+"</small></div></div></div>";
+}
+function openBill(id){
+ const b=billsL.find(x=>x.id===id);if(!b)return;bCur=b;curDept="bills";
+ const rows=(b.items||[]).map((x,i)=>"<tr><td>"+(i+1)+'</td><td style="text-align:left">'+esc(x.d)+"</td><td>"+esc(x.u)+"</td><td>"+esc(x.q)+"</td><td>"+esc(x.r)+"</td><td>"+inr((parseFloat(x.q)||0)*(parseFloat(x.r)||0))+"</td></tr>").join("");
+ let h=brandHtml()+"<h2>"+esc(b.type||"Bill")+" "+esc(b.no)+"</h2><p>"+esc(b.date)+" | "+esc(b.proj)+" | <b>"+esc(b.contractor)+"</b></p><p>Period: "+esc(b.from||"-")+" to "+esc(b.to||"-")+'</p><div class="bsc"><table class="bt"><tr><th>Sl</th><th>Work</th><th>Unit</th><th>Qty</th><th>Rate</th><th>Amount</th></tr>'+rows+"</table></div>";
+ h+="<p>Gross "+inr(b.gross)+" | GST "+inr(b.gst)+" | Retention -"+inr(b.ret)+" | Advance and other -"+inr((b.adv||0)+(b.oth||0))+'</p><p style="font-size:18px"><b>Net payable: '+inr(b.net)+"</b></p>";
+ h+="<p><b>Status:</b> "+esc(b.status)+"</p>"+(b.verifiedBy?"<p>Verified by "+esc(b.verifiedBy)+(b.verifyNote?" - "+esc(b.verifyNote):"")+"</p>":"")+(b.approvedBy?"<p>Approved by "+esc(b.approvedBy)+(b.approveNote?" - "+esc(b.approveNote):"")+"</p>":"")+(b.rejectNote||b.rejectBy?"<p style=\"color:#c0392b\">Rejected by "+esc(b.rejectBy||"")+(b.rejectNote?" - "+esc(b.rejectNote):"")+"</p>":"")+(b.paidOn?"<p>Paid on "+esc(b.paidOn)+" (ref "+esc(b.paidRef||"-")+") by "+esc(b.paidBy||"")+"</p>":"")+(b.note?"<p><b>Note:</b> "+esc(b.note)+"</p>":"");
+ $("bv").innerHTML='<div id="bvbox" style="background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:12px">'+h+"</div>";
+ let a="";
+ if(b.status==="Submitted"&&(me.role==="billing"||me.role==="admin"))a='<label for="bv_n">Note (optional)</label><textarea id="bv_n"></textarea><div class="acts" style="margin-top:10px"><button class="btn" data-act="verify" type="button" style="background:var(--ok);color:#fff">Verify</button><button class="btn alt" data-act="reject" type="button">Reject</button></div>';
+ else if(b.status==="Verified"&&me.role==="admin")a='<label for="bv_n">Note (optional)</label><textarea id="bv_n"></textarea><div class="acts" style="margin-top:10px"><button class="btn" data-act="approve" type="button" style="background:var(--ok);color:#fff">Approve (HOD)</button><button class="btn alt" data-act="reject" type="button">Reject</button></div>';
+ else if(b.status==="Approved"&&(me.role==="billing"||me.role==="admin"))a='<label for="bv_pd">Paid on</label><input type="date" id="bv_pd" value="'+today()+'"><label for="bv_pr">Payment reference</label><input id="bv_pr"><button class="btn" data-act="paid" type="button" style="margin-top:10px">Mark as paid</button>';
+ else if(b.status==="Rejected"&&b.createdBy===me.uid)a='<button class="btn" data-act="edit" type="button">Edit and resubmit</button>';
+ $("bv_act").innerHTML=a;$("bv_msg").textContent="";
+ $("bv_del").style.display=me.role==="admin"?"block":"none";$("bv_del").textContent="Delete this bill (HOD)";$("bv_del").dataset.ask="0";
+ show("s-bview");
+}
+$("bv_act").onclick=async e=>{
+ const act=e.target.dataset.act;if(!act||!bCur)return;
+ if(act==="edit"){openBillForm(bCur);return}
+ const note=($("bv_n")||{value:""}).value.trim(),nm=me.name||"";
+ let patch;
+ if(act==="verify")patch={status:"Verified",verifiedBy:nm,verifyNote:note};
+ else if(act==="approve")patch={status:"Approved",approvedBy:nm,approveNote:note};
+ else if(act==="reject")patch={status:"Rejected",rejectBy:nm,rejectNote:note};
+ else patch={status:"Paid",paidOn:$("bv_pd").value||today(),paidRef:($("bv_pr").value||"").trim(),paidBy:nm};
+ try{
+  await Promise.race([updateDoc(doc(db,"bills",bCur.id),{...patch,updatedAt:serverTimestamp()}),new Promise(res=>setTimeout(res,4000))]);
+  const i=billsL.findIndex(x=>x.id===bCur.id);if(i>=0)Object.assign(billsL[i],patch);
+  openBill(bCur.id);$("bv_msg").style.color="";$("bv_msg").textContent="Done: "+patch.status+".";
+ }catch(x){err("bv_msg","Not saved. You may not have access for this step.")}
+};
+$("bv_print").onclick=()=>{if(bCur)printDoc(billPrintHtml(bCur),false,()=>openBill(bCur.id))};
+$("bv_back").onclick=()=>openDept("bills");
+$("bv_del").onclick=async()=>{
+ if(!bCur)return;
+ if($("bv_del").dataset.ask!=="1"){$("bv_del").dataset.ask="1";$("bv_del").textContent="Tap again to delete";return}
+ try{await deleteDoc(doc(db,"bills",bCur.id));openDept("bills")}catch(e){err("bv_msg","Only HOD admin can delete.")}
+};
+$("cdel").onclick=async()=>{
+ if(!curC)return;
+ if($("cdel").dataset.ask!=="1"){$("cdel").dataset.ask="1";$("cdel").textContent="Tap again to delete";return}
+ try{const t=curC.type;await deleteDoc(doc(db,"checklists",curC.id));openDept(t)}catch(e){$("m5").style.color="#c0392b";$("m5").textContent="Only HOD admin can delete."}
+};
+
+const notOkAll=()=>{const o=[];cks.forEach(c=>(c.items||[]).forEach(i=>{if(i.v==="no")o.push({c,i})}));return o.sort((a,b)=>String(b.c.date).localeCompare(String(a.c.date)))};
+function notOkHtml(){
+ const L=notOkAll();if(!L.length)return "";
+ return '<div class="al"><b>🔴 Not OK points</b> - '+L.length+" in total. Only you (HOD admin) see this panel.</div>"+L.slice(0,12).map(x=>'<div class="item" tabindex="0" data-k="c" data-id="'+esc(x.c.id)+'" style="border-left-color:#c0392b"><b>'+esc(x.i.t)+"</b><span>"+esc((CK[x.c.type]||{}).title||"")+" | "+esc(x.c.proj)+" "+esc(x.c.tower||"")+" / "+esc(x.c.floor||"")+" | "+esc(x.c.date)+(x.i.r?" | Remark: "+esc(x.i.r):"")+"</span></div>").join("");
+}
+function barSvg(lab,val,col){const mx=Math.max(1,...val),n=val.length,bw=290/n;return '<svg viewBox="0 0 300 150" width="100%" role="img">'+val.map((v,i)=>{const h=100*v/mx,x=5+i*bw;return '<rect x="'+(x+4)+'" y="'+(118-h)+'" width="'+(bw-8)+'" height="'+h+'" rx="3" fill="'+col+'"/><text class="cv" x="'+(x+bw/2)+'" y="'+(114-h)+'" text-anchor="middle">'+(v||"")+'</text><text class="cl" x="'+(x+bw/2)+'" y="138" text-anchor="middle">'+lab[i]+"</text>"}).join("")+"</svg>"}
+function donutSvg(p){
+ const T=p.reduce((a,x)=>a+x.v,0);if(!T)return '<div class="empty" style="padding:14px">No data yet.</div>';
+ const C=2*Math.PI*40;let off=0;
+ const seg=p.filter(x=>x.v).map(x=>{const len=C*x.v/T,e='<circle cx="60" cy="60" r="40" fill="none" stroke="'+x.c+'" stroke-width="22" stroke-dasharray="'+len+" "+(C-len)+'" stroke-dashoffset="'+(-off)+'" transform="rotate(-90 60 60)"/>';off+=len;return e}).join("");
+ return '<div style="display:flex;align-items:center;gap:14px"><svg viewBox="0 0 120 120" width="120" height="120" role="img">'+seg+'<text x="60" y="66" text-anchor="middle" style="font:bold 18px sans-serif;fill:var(--ink)">'+T+'</text></svg><div class="lg" style="flex-direction:column">'+p.map(x=>'<span><i style="background:'+x.c+'"></i>'+x.l+": "+x.v+"</span>").join("")+"</div></div>";
+}
+const chartCard=(t,svg)=>'<div class="chart"><h4>'+t+"</h4>"+svg+"</div>";
+function chartsHtml(){
+ const days=[],vals=[];
+ for(let i=6;i>=0;i--){const d=addD(today(),-i);days.push(d.slice(5));vals.push(store.filter(r=>r.date===d).reduce((a,r)=>a+(parseFloat(r.lab)||0),0))}
+ const cs=k=>cks.filter(c=>(c.status||"submitted")===k).length,os=k=>obsL.filter(o=>o.status===k).length;
+ let h=chartCard("Workers on site, last 7 days",barSvg(days,vals,"#2e7bb5"));
+ h+=chartCard("Checklists by status",donutSvg([{l:"Pending",v:cs("submitted"),c:"#f2b705"},{l:"Approved",v:cs("approved"),c:"#1f7a4d"},{l:"Rejected",v:cs("rejected"),c:"#c0392b"}]));
+ h+=chartCard("Observations by status",donutSvg([{l:"Open",v:os("Open"),c:"#c0392b"},{l:"Rectified",v:os("Rectified"),c:"#f2b705"},{l:"Closed",v:os("Closed"),c:"#1f7a4d"}]));
+ if(["admin","engineer","siteadmin","billing"].includes(me.role)){
+  const bs=k=>Math.round(billsL.filter(b=>b.status===k).reduce((a,b)=>a+(+b.net||0),0)/1000);
+  h+=chartCard("Bills by status (₹ thousand)",barSvg(["Submitted","Verified","Approved","Paid"],[bs("Submitted"),bs("Verified"),bs("Approved"),bs("Paid")],"#8a5fb8"));
+ }
+ return '<h3 style="margin:6px 0 8px">Charts</h3>'+h;
+}
+function recInfo(path){
+ const p=String(path).split("/"),c=p[0],id=p[1],f=a=>(a||[]).find(x=>x.id===id);let r;
+ if(c==="reports"&&(r=f(store)))return{proj:r.proj,t:"Daily report "+(r.proj||"")+" "+(r.date||"")};
+ if(c==="checklists"&&(r=f(cks)))return{proj:r.proj,t:(CK[r.type]?CK[r.type].title:"Checklist")+" "+(r.proj||"")+" "+(r.tower||"")+"/"+(r.floor||"")};
+ if(c==="observations"&&(r=f(obsL)))return{proj:r.proj,t:r.kind+" observation: "+(r.cat||"")+" - "+(r.proj||"")};
+ if(c==="bills"&&(r=f(billsL)))return{proj:r.proj,t:"Bill "+(r.no||"")+" - "+(r.contractor||"")};
+ if(c==="bbs"&&(r=f(bbsL)))return{proj:(r.info||{}).proj,t:"BBS "+((r.info||{}).proj||"")};
+ const mk={stock:"stock",castlog:"cast",drawings:"draw",projects:"projects"}[c];
+ if(mk&&(r=f(M[mk])))return{proj:r.proj||r.name,t:mk==="stock"?"Stock "+(r.item||""):mk==="cast"?"Casting "+(r.floor||""):mk==="draw"?"Drawing "+(r.no||""):"Project "+(r.name||"")};
+ if(c==="users"&&(r=f(U)))return{proj:"",t:"User "+(r.name||"")};
+ return{proj:"",t:c+"/"+id};
+}
+function logAct(action,summary,proj){
+ if(!me)return;
+ try{setDoc(doc(collection(db,"logs")),{at:serverTimestamp(),by:me.uid,byName:me.name||"",role:me.role,roleLabel:me.roleLabel||"",action,summary:summary||"",proj:proj||""}).catch(()=>{})}catch(e){}
+}
+function renderLog(){
+ if(!me||me.role!=="admin")return;
+ const q=nk($("lq").value);
+ const L=LG.filter(l=>!q||nk([l.byName,l.action,l.summary,l.proj,l.role,l.roleLabel].join(" ")).includes(q));
+ $("llist").innerHTML=L.length?L.map(l=>{const w=l.at&&l.at.toDate?l.at.toDate().toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}):"just now";return '<div class="item" style="cursor:default"><b>'+esc(l.action)+" - "+esc(l.summary)+"</b><span>"+esc(w)+" | "+esc(l.byName||"")+" ("+esc(l.roleLabel||RL[l.role]||l.role||"")+")"+(l.proj?" | "+esc(l.proj):"")+"</span></div>"}).join(""):'<div class="empty">No activity recorded yet.</div>';
+}
+$("lq").oninput=()=>renderLog();
+$("helpback").onclick=()=>show("s-dash");
+const upOff=()=>{$("offl").style.display=navigator.onLine?"none":"block"};
+addEventListener("online",upOff);addEventListener("offline",upOff);upOff();
+if("serviceWorker" in navigator)addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})});
+let fType="all";
+const FT={all:"All files",formwork:"🧱 Formwork checklists",safety:"🦺 Safety checklists",quality:"✅ Quality checklists",bbs:"📐 BBS schedules"};
+function fileItems(){
+ const a=cks.filter(c=>c.status==="approved").map(c=>({k:"c",type:c.type,proj:c.proj||"",date:c.date||"",c}));
+ const b=bbsL.map(x=>({k:"b",type:"bbs",proj:(x.info||{}).proj||"",date:(x.info||{}).date||"",b:x}));
+ return a.concat(b);
+}
+function renderFiles(){
+ if(!me)return;
+ const all=fileItems(),n=t=>all.filter(x=>x.type===t).length;
+ $("fcards").innerHTML=["formwork","safety","quality","bbs"].map(t=>'<div class="cd tap" data-ft="'+t+'" tabindex="0" role="button"'+(fType===t?' style="border-left-color:var(--ok)"':"")+"><b>"+n(t)+"</b><span>"+FT[t]+"</span></div>").join("");
+ const pn=[...new Set(all.map(x=>x.proj).filter(Boolean))].sort(),cur=$("ffp").value||"All projects";
+ $("ffp").innerHTML="<option>All projects</option>"+pn.map(p=>"<option>"+esc(p)+"</option>").join("");$("ffp").value=pn.includes(cur)?cur:"All projects";
+ const q=nk($("ffq").value),pj=$("ffp").value;
+ let L=all.filter(x=>(fType==="all"||x.type===fType)&&(pj==="All projects"||x.proj===pj));
+ if(q)L=L.filter(x=>nk(x.k==="c"?[x.c.proj,x.c.tower,x.c.floor,x.c.createdByName,x.c.remarks,x.c.reviewedBy].join(" "):[(x.b.info||{}).proj,(x.b.info||{}).loc,(x.b.info||{}).dwg,x.b.createdByName].join(" ")).includes(q));
+ L.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ $("fhead").textContent=FT[fType]+" ("+L.length+")";
+ $("flist").innerHTML=L.length?L.map(x=>x.k==="c"?ckRow(x.c):'<div class="item" tabindex="0" data-k="b" data-id="'+esc(x.b.id)+'"><b>BBS - '+esc((x.b.info||{}).proj||"Project")+" "+esc((x.b.info||{}).loc||"")+"</b><span>"+esc((x.b.info||{}).date||"")+" | "+(x.b.rows||[]).length+" bars | "+(x.b.totalKg||0).toFixed(1)+" kg</span></div>").join(""):'<div class="empty">No saved files here yet.</div>';
+ bindItems("#flist .item");
+}
+const pickFolder=e=>{const c=e.target.closest("[data-ft]");if(c){fType=fType===c.dataset.ft?"all":c.dataset.ft;renderFiles()}};
+$("fcards").addEventListener("click",pickFolder);
+$("fcards").addEventListener("keydown",e=>{if(e.key==="Enter")pickFolder(e)});
+$("ffp").onchange=()=>renderFiles();$("ffq").oninput=()=>renderFiles();
+function cardGo(go){
+ const p=go.split(":"),a=p[0];
+ if(a==="rep"){const t=p[1]==="today";$("xf").value=t?today():"";$("xt").value=t?today():"";$("rfs").value=t?"All":p[1];show("s-list")}
+ else if(a==="ck"){openDept(p[1]);$("dfs").value=p[2]||"All";renderDept()}
+ else if(a==="rej"){
+  if(store.some(r=>r.status==="rejected")){$("xf").value="";$("xt").value="";$("rfs").value="Rejected";show("s-list")}
+  else{const t=["formwork","safety","quality"].find(k=>cks.some(c=>c.type===k&&c.status==="rejected"))||"formwork";openDept(t);$("dfs").value="Rejected";renderDept()}
+ }
+ else if(a==="cast")openDept("cast");
+ else if(a==="obs"){
+  let k=p[1];
+  if(k==="overdue"){const s1=obsL.filter(o=>o.kind==="safety"&&overdue(o)).length,q1=obsL.filter(o=>o.kind==="quality"&&overdue(o)).length;k=s1>=q1?"safety":"quality"}
+  openDept(k);$("obfs").value=p[2]||"Overdue";renderDept();
+ }
+ else if(a==="hod"){const e=$("hodnot");if(e&&e.scrollIntoView)e.scrollIntoView({behavior:"smooth",block:"start"})}
+}
+$("cards").addEventListener("click",e=>{const c=e.target.closest("[data-go]");if(c)cardGo(c.dataset.go)});
+$("cards").addEventListener("keydown",e=>{if(e.key==="Enter"){const c=e.target.closest("[data-go]");if(c)cardGo(c.dataset.go)}});
+["xf","xt","rfs"].forEach(i=>$(i).onchange=()=>renderList());
+$("dfs").onchange=()=>renderDept();
+function sumGroup(L,keyf){
+ const m={};
+ L.filter(b=>b.status!=="Rejected").forEach(b=>{const k=keyf(b)||"-",x=m[k]=m[k]||{n:0,gross:0,gst:0,ret:0,net:0,paid:0};x.n++;x.gross+=+b.gross||0;x.gst+=+b.gst||0;x.ret+=+b.ret||0;x.net+=+b.net||0;if(b.status==="Paid")x.paid+=+b.net||0});
+ return m;
+}
+function sumTable(title,m){
+ const keys=Object.keys(m).sort();if(!keys.length)return "";
+ const T={n:0,gross:0,gst:0,ret:0,net:0,paid:0};
+ const rows=keys.map(k=>{const x=m[k];Object.keys(T).forEach(f=>{T[f]+=x[f]});return '<tr><td style="text-align:left">'+esc(k)+"</td><td>"+x.n+"</td><td>"+inr(x.gross)+"</td><td>"+inr(x.gst)+"</td><td>"+inr(x.ret)+"</td><td>"+inr(x.net)+"</td><td>"+inr(x.paid)+"</td><td>"+inr(x.net-x.paid)+"</td></tr>"}).join("");
+ return '<h4 style="margin:12px 0 6px">'+title+'</h4><div class="bsc"><table class="bt"><tr><th>Name</th><th>Bills</th><th>Gross</th><th>GST</th><th>Retention held</th><th>Net billed</th><th>Paid</th><th>Outstanding</th></tr>'+rows+'<tr><th style="text-align:left">Total</th><th>'+T.n+"</th><th>"+inr(T.gross)+"</th><th>"+inr(T.gst)+"</th><th>"+inr(T.ret)+"</th><th>"+inr(T.net)+"</th><th>"+inr(T.paid)+"</th><th>"+inr(T.net-T.paid)+"</th></tr></table></div>";
+}
+function billSummaryHtml(L){
+ if(!L.length)return "";
+ return '<h3 style="margin:14px 0 4px">Summary</h3><p style="color:var(--mute);font-size:13px;margin:0">Rejected bills are not counted. Outstanding means net billed minus paid.</p>'+sumTable("By project",sumGroup(L,b=>b.proj))+sumTable("By contractor",sumGroup(L,b=>b.contractor))+sumTable("By month",sumGroup(L,b=>(b.date||"").slice(0,7)));
+}
+function billBackupHtml(){
+ if(!(me.role==="admin"||me.role==="billing"))return "";
+ let last="";try{last=localStorage.getItem("billBackup")||""}catch(e){}
+ const old=!last||(Date.now()-new Date(last+"T12:00:00").getTime())>7*864e5;
+ return '<h3 style="margin:14px 0 4px">Backup</h3><div class="al"'+(old?"":' style="background:#e8f5ee;color:#124d2c;border-color:#9ccfb2"')+">"+(last?"Last backup: "+esc(last)+(old?". It is more than 7 days old. Please take a new backup.":"."):"No backup taken yet. Please take one now.")+'</div><div class="acts"><button class="btn alt" data-bk="xl" type="button">Download Excel backup</button><button class="btn alt" data-bk="json" type="button">Download full backup (JSON)</button></div><div class="msg" id="dbkm" role="status"></div><p style="color:var(--mute);font-size:13px">Keep the file safe, for example in Google Drive. The live data also stays in Firestore.</p>';
+}
+function dlBlob(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove()}
+function saveBook(sheets,file){
+ try{const wb=XLSX.utils.book_new();sheets.forEach(x=>XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(x[1]),x[0]));XLSX.writeFile(wb,file+".xlsx")}
+ catch(e){saveAoa(sheets[0][1],file)}
+}
+function sumRows(L,keyf){const m=sumGroup(L,keyf);return Object.keys(m).sort().map(k=>[k,m[k].n,m[k].gross,m[k].gst,m[k].ret,m[k].net,m[k].paid,m[k].net-m[k].paid])}
+function billBackup(k){
+ if(!(me.role==="admin"||me.role==="billing"))return;
+ const L=billsL.slice().sort((a,b)=>String(a.no).localeCompare(String(b.no))),d=today();
+ if(!L.length){err("dbkm","There are no bills to back up yet.");return}
+ if(k==="json"){
+  const clean=b=>{const o={...b};["createdAt","updatedAt"].forEach(f=>{if(o[f]&&o[f].toDate)o[f]=o[f].toDate().toISOString()});return o};
+  dlBlob(new Blob([JSON.stringify({exportedAt:new Date().toISOString(),exportedBy:me.name||"",company:co.name||"",bills:L.map(clean)},null,1)],{type:"application/json"}),"Bills_backup_"+d+".json");
+ }else{
+  const head=["Bill no","Date","Project","Contractor","Type","Period from","Period to","Gross","GST %","GST","Retention %","Retention","Advance recovery","Other deduction","Net payable","Status","Prepared by","Verified by","Approved by","Paid on","Payment ref","Note"];
+  const rows=L.map(b=>[b.no,b.date,b.proj,b.contractor,b.type,b.from||"",b.to||"",b.gross,b.gstPct,b.gst,b.retPct,b.ret,b.adv||0,b.oth||0,b.net,b.status,b.createdByName||"",b.verifiedBy||"",b.approvedBy||"",b.paidOn||"",b.paidRef||"",b.note||""]);
+  const items=[["Bill no","Sl","Description","Unit","Quantity","Rate","Amount"]];
+  L.forEach(b=>(b.items||[]).forEach((x,i)=>items.push([b.no,i+1,x.d,x.u,parseFloat(x.q)||0,parseFloat(x.r)||0,(parseFloat(x.q)||0)*(parseFloat(x.r)||0)])));
+  const sh=["Name","Bills","Gross","GST","Retention held","Net billed","Paid","Outstanding"];
+  saveBook([["Bills",[[co.name||"Company"],["Billing backup",d],[],head].concat(rows)],["Items",items],["By project",[sh].concat(sumRows(L,b=>b.proj))],["By contractor",[sh].concat(sumRows(L,b=>b.contractor))]],"Bills_backup_"+d);
+ }
+ try{localStorage.setItem("billBackup",d)}catch(e){}
+ logAct("Billing backup",k==="json"?"JSON file":"Excel file","");
+ renderDept();
+ const m=$("dbkm");if(m){m.style.color="";m.textContent="Backup downloaded. Keep the file safe."}
+}
+$("dsum").addEventListener("click",e=>{const k=e.target.dataset.bk;if(k)billBackup(k)});
+const cd2=(n,l)=>'<div class="cd"><b>'+n+"</b><span>"+l+"</span></div>";
+const RL={supervisor:"Supervisor",engineer:"Engineer",safety:"Safety officer",quality:"Quality engineer",billing:"Billing department",siteadmin:"Site admin",admin:"HOD admin"};
+const domain=()=>co.domain||"dpr.local";
+const nextEmp=()=>{let m=0;U.forEach(u=>{const x=/^EMP-(\d+)$/.exec(u.empId||"");if(x)m=Math.max(m,+x[1])});return "EMP-"+String(m+1).padStart(4,"0")};
+function genPw(){const c="abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789",a=new Uint32Array(10);crypto.getRandomValues(a);return [...a].map(n=>c[n%c.length]).join("")}
+function mkUser(name){let b=nk(name).replace(/[^a-z0-9]+/g,".").replace(/^\.+|\.+$/g,"");if(!b)b="emp"+nextEmp().slice(-4);let u=b,i=1;const used=U.map(x=>nk(x.username));while(used.includes(u))u=b+(++i);return u}
+async function makeAuthUser(email,pw){
+ const app2=initializeApp(firebaseConfig,"adm"+Date.now());
+ try{const a2=getAuth(app2);const cr=await createUserWithEmailAndPassword(a2,email,pw);const uid=cr.user.uid;await signOut(a2);return uid}
+ finally{try{await deleteApp(app2)}catch(e){}}
+}
+function openTeam(){curDept="team";show("s-team")}
+function renderTeam(){
+ if(!me||me.role!=="admin")return;
+ const q=nk($("tq").value),act=U.filter(u=>u.active!==false).length;
+ const fsel=$("tfilt").value||"All roles",labs=BR.map(r=>RL[r]).concat(CR.map(c=>c.label));
+ $("tfilt").innerHTML="<option>All roles</option>"+labs.map(l=>"<option>"+esc(l)+"</option>").join("");$("tfilt").value=labs.includes(fsel)?fsel:"All roles";
+ const fl=$("tfilt").value;
+ $("tcards").innerHTML=cd2(U.length,"People")+cd2(act,"Active")+cd2(U.length-act,"Switched off");
+ const L=U.slice().sort((a,b)=>String(a.empId||"~").localeCompare(String(b.empId||"~"))).filter(u=>(!q||nk([u.name,u.empId,u.username,u.email,u.role,u.roleLabel].join(" ")).includes(q))&&(fl==="All roles"||(u.roleLabel||RL[u.role]||u.role)===fl));
+ $("tlist").innerHTML=L.length?L.map(u=>'<div class="item" tabindex="0" data-id="'+esc(u.id)+'"><b>'+esc(u.empId||"No ID")+" - "+esc(u.name||"")+"</b><span>"+esc(u.roleLabel||RL[u.role]||u.role||"")+" | "+esc(u.username||u.email||"")+" | "+esc(Array.isArray(u.projects)?u.projects.join(", "):"All projects")+'</span> <i class="badge st-'+(u.active===false?"rejected":"approved")+'">'+(u.active===false?"Off":"Active")+"</i></div>").join(""):'<div class="empty">No people yet.</div>';
+ document.querySelectorAll("#tlist .item").forEach(n=>{const go=()=>openTform(n.dataset.id);n.onclick=go;n.onkeydown=e=>{if(e.key==="Enter")go()}});
+}
+function updMail(){const u=$("tf_user").value.trim().toLowerCase();$("tf_mail").textContent=u?u+"@"+domain():""}
+function openTform(id){
+ tEdit=id||null;mkUid=null;const u=id?U.find(x=>x.id===id):null;
+ $("tf_msg").textContent="";$("tf_cred").style.display="none";
+ $("tft").textContent=u?"Edit employee":"New employee";
+ $("tf_name").value=u?u.name||"":"";$("tf_emp").value=u?u.empId||"":nextEmp();$("tf_role").innerHTML=roleOptions(u?((u.roleLabel&&CR.find(c=>c.label===u.roleLabel&&c.base===u.role))?"c:"+CR.find(c=>c.label===u.roleLabel&&c.base===u.role).key:"b:"+(u.role||"supervisor")):"b:supervisor");
+ $("tf_dept").value=u?u.dept||"":"";
+ const names=M.projects.filter(p=>p.status!=="Completed").map(p=>p.name);if(u&&Array.isArray(u.projects))u.projects.forEach(n=>{if(!names.includes(n))names.push(n)});
+ const all=!u||!Array.isArray(u.projects);
+ $("tf_all").checked=all;
+ $("tf_pjl").innerHTML=names.length?names.map(n=>'<label class="pj"><input type="checkbox" class="tf_p" value="'+esc(n)+'"'+((!all&&u.projects.includes(n))?" checked":"")+(all?" disabled":"")+"> "+esc(n)+"</label>").join(""):'<p style="color:var(--mute);font-size:13px">No projects yet. Add them in Projects and Sites first, or keep All projects.</p>';
+ $("tf_pjbox").style.display=rsel().role==="admin"?"none":"block";$("tf_phone").value=u?u.phone||"":"";
+ $("tf_new").style.display=u?"none":"block";$("tf_old").style.display=u?"block":"none";
+ $("tf_reset").style.display=(u&&u.email)?"block":"none";$("tf_pwbox").style.display=u?"block":"none";$("tf_npw").value="";$("tf_save").style.display="block";
+ if(u){$("tf_act").value=u.active===false?"0":"1";$("tf_info").textContent="Login: "+(u.username||"-")+" | "+(u.email||"-")}
+ else{$("tf_user").value="";$("tf_user").dataset.t="";$("tf_pw").value=genPw();updMail()}
+ show("s-tform");
+}
+$("tnew").onclick=()=>openTform(null);
+$("tf_all").onchange=()=>{document.querySelectorAll(".tf_p").forEach(x=>{x.disabled=$("tf_all").checked})};
+$("tf_role").onchange=()=>{$("tf_pjbox").style.display=rsel().role==="admin"?"none":"block"};
+const tfProjects=()=>{if(rsel().role==="admin"||$("tf_all").checked)return null;return [...document.querySelectorAll(".tf_p:checked")].map(x=>x.value)};
+$("tq").oninput=()=>renderTeam();
+$("tf_back").onclick=()=>openTeam();
+$("tf_setpw").onclick=async()=>{
+ const pw=$("tf_npw").value.trim();
+ if(pw.length<6){err("tf_msg","The password needs at least 6 characters.");return}
+ try{
+  const {getFunctions,httpsCallable}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-functions.js");
+  await httpsCallable(getFunctions(app),"setUserPassword")({uid:tEdit,password:pw});
+  const u=U.find(x=>x.id===tEdit)||{};logAct("Password set","User "+(u.name||""),"");
+  $("tf_msg").style.color="";$("tf_msg").textContent="New password set. Tell the person: "+pw;$("tf_npw").value="";
+ }catch(e){err("tf_msg","Direct password reset is not switched on yet. It needs a small server function on the paid Blaze plan. For now reset it in the Firebase console, or send a reset email.")}
+};
+$("tf_gen").onclick=()=>{$("tf_pw").value=genPw()};
+$("tf_name").oninput=()=>{if(tEdit)return;if(!$("tf_user").dataset.t)$("tf_user").value=mkUser($("tf_name").value);updMail()};
+$("tf_user").oninput=()=>{$("tf_user").dataset.t="1";updMail()};
+$("tf_reset").onclick=async()=>{
+ const u=U.find(x=>x.id===tEdit);if(!u||!u.email)return;
+ try{await sendPasswordResetEmail(auth,u.email);$("tf_msg").style.color="";$("tf_msg").textContent="Reset email sent to "+u.email+". It reaches the person only if this is a real mailbox."}catch(e){err("tf_msg","Could not send the email.")}
+};
+$("tf_save").onclick=async()=>{
+ const g=i=>$("tf_"+i).value.trim();
+ if(!g("name")){err("tf_msg","Enter the full name.");return}
+ const wait=new Promise(res=>setTimeout(res,4000));
+ if(tEdit){
+  if(tEdit===me.uid&&($("tf_act").value==="0"||rsel().role!=="admin")){err("tf_msg","You cannot switch off or demote your own admin account.");return}
+  const pj=tfProjects();if(pj&&!pj.length){err("tf_msg","Tick at least one project, or choose All projects.");return}
+  try{
+   await Promise.race([setDoc(doc(db,"users",tEdit),{name:g("name"),empId:g("emp"),role:rsel().role,roleLabel:rsel().roleLabel,dept:g("dept"),phone:g("phone"),projects:pj,active:$("tf_act").value!=="0",updatedAt:serverTimestamp()},{merge:true}),wait]);
+   $("tf_msg").style.color="";$("tf_msg").textContent="Saved.";setTimeout(openTeam,800);
+  }catch(e){err("tf_msg","Not saved. Publish the new Firestore rules first.")}
+  return;
+ }
+ const user=g("user").toLowerCase().replace(/[^a-z0-9._-]/g,"");
+ if(user.length<3){err("tf_msg","Username must have at least 3 letters or numbers.");return}
+ if(U.some(x=>nk(x.username)===user)){err("tf_msg","This username is already used.");return}
+ const pw=g("pw");if(pw.length<6){err("tf_msg","The password needs at least 6 characters.");return}
+ const pj=tfProjects();if(pj&&!pj.length){err("tf_msg","Tick at least one project, or choose All projects.");return}
+ const email=user+"@"+domain();
+ $("tf_msg").style.color="";$("tf_msg").textContent="Creating the login...";
+ let uid;
+ try{uid=(mkUid&&mkUid.email===email)?mkUid.uid:await makeAuthUser(email,pw);mkUid={uid,email}}
+ catch(e){
+  const c=e&&e.code;
+  err("tf_msg",c==="auth/email-already-in-use"?"This login already exists. Use another username.":c==="auth/weak-password"?"The password is too weak. Use at least 6 characters.":c==="auth/invalid-email"?"The login email is not valid. Check the company domain.":c==="auth/operation-not-allowed"?"Email and password sign-in is not enabled in Firebase.":"Could not create the login. Check the internet and try again.");
+  return;
+ }
+ const emp=g("emp")||nextEmp();
+ try{
+  await Promise.race([setDoc(doc(db,"users",uid),{name:g("name"),empId:emp,role:rsel().role,roleLabel:rsel().roleLabel,dept:g("dept"),phone:g("phone"),projects:pj,username:user,email,active:true,createdAt:serverTimestamp(),createdBy:me.uid}),wait]);
+ }catch(e){err("tf_msg","The login was created, but the profile was not saved. Publish the new Firestore rules, then press Save again.");return}
+ const link=location.origin+location.pathname;
+ const txt=(co.name?co.name+"\n":"")+"Your login for the site app\nApp: "+link+"\nUsername: "+user+"\nPassword: "+pw+"\nPlease change the password after your first login.";
+ $("tf_msg").textContent="";
+ $("tf_cred").innerHTML='<div class="al" style="background:#e8f5ee;color:#124d2c;border-color:#9ccfb2"><b>Login created for '+esc(g("name"))+"</b><br>Employee ID: "+esc(emp)+"<br>Username: <b>"+esc(user)+"</b><br>Login email: "+esc(email)+"<br>Password: <b>"+esc(pw)+'</b></div><a class="btn" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;margin-bottom:8px" href="https://wa.me/?text='+encodeURIComponent(txt)+'">Send on WhatsApp</a><button class="btn alt" id="tf_cp" type="button" style="margin-bottom:8px">Copy login details</button>';
+ $("tf_cred").style.display="block";$("tf_save").style.display="none";
+ $("tf_cp").onclick=()=>{try{navigator.clipboard.writeText(txt).then(()=>{$("tf_cp").textContent="Copied"})}catch(e){}};
+};
+$("pwback").onclick=()=>show("s-dash");
+$("pwsave").onclick=async()=>{
+ const a=$("pw1").value,b=$("pw2").value;
+ if(a.length<6){err("pwm","The password needs at least 6 characters.");return}
+ if(a!==b){err("pwm","The two passwords do not match.");return}
+ try{await updatePassword(auth.currentUser,a);$("pwm").style.color="";$("pwm").textContent="Password changed.";$("pw1").value="";$("pw2").value=""}
+ catch(e){err("pwm",e&&e.code==="auth/requires-recent-login"?"For safety, sign out, sign in again, then change the password.":"Could not change the password. Try again.")}
+};
+function projSummary(){
+ const names=[...new Set([...store.map(r=>r.proj),...cks.map(c=>c.proj),...obsL.map(o=>o.proj)].filter(Boolean))].sort();
+ if(!names.length)return "";
+ const t=today();
+ const rows=names.map(n=>{
+  const rp=store.filter(r=>r.proj===n),ck=cks.filter(c=>c.proj===n),ob=obsL.filter(o=>o.proj===n),td=rp.filter(r=>r.date===t);
+  const pend=rp.filter(r=>(r.status||"submitted")==="submitted").length+ck.filter(c=>c.status==="submitted").length;
+  const od=ob.filter(overdue).length;
+  return '<tr><td style="text-align:left">'+esc(n)+"</td><td>"+td.length+"</td><td>"+td.reduce((a,r)=>a+(parseFloat(r.lab)||0),0)+"</td><td>"+pend+"</td><td>"+ob.filter(o=>o.status==="Open").length+'</td><td style="font-weight:700;color:'+(od?"#c0392b":"inherit")+'">'+od+"</td></tr>";
+ }).join("");
+ return '<h3 style="margin:6px 0 8px">Project-wise summary</h3><div class="bsc" style="margin-bottom:14px"><table class="bt"><tr><th>Project</th><th>Reports today</th><th>Workers today</th><th>Pending approvals</th><th>Open observations</th><th>Overdue</th></tr>'+rows+"</table></div>";
+}
+const overdue=o=>o.status==="Open"&&o.tdate&&o.tdate<today();
+const lateDays=o=>Math.round((new Date(today()+"T12:00:00")-new Date(o.tdate+"T12:00:00"))/86400000);
+let prnBack=null;
+function printDoc(html,land,back){$("prn").innerHTML=html;$("s-prn").classList.toggle("land",!!land);prnBack=back||null;show("s-prn")}
+$("pr_go").onclick=()=>window.print();
+$("pr_back").onclick=()=>{if(prnBack)prnBack();else show("s-dash")};
+$("rpr").onclick=()=>window.print();
+function saveAoa(aoa,file){
+ try{const ws=XLSX.utils.aoa_to_sheet(aoa);const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,"Report");XLSX.writeFile(wb,file+".xlsx")}
+ catch(e){
+  const q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+aoa.map(r=>r.map(q).join(",")).join("\n")],{type:"text/csv"}));a.download=file+".csv";document.body.appendChild(a);a.click();a.remove();
+ }
+}
+function ckPrintHtml(type,c){
+ const K=CK[type],lab={ok:"OK",no:"NOT OK",na:"N/A"};
+ const items=c?(c.items||[]):K.items.map(t=>({t,v:"",r:""}));
+ const rows=items.map((i,n)=>"<tr><td>"+(n+1)+'</td><td style="text-align:left">'+esc(i.t)+"</td><td>"+(c?'<b style="color:'+(i.v==="no"?"#c0392b":"#111")+'">'+(lab[i.v]||"")+"</b>":"☐ OK &nbsp; ☐ Not OK &nbsp; ☐ N/A")+'</td><td style="text-align:left;width:34%">'+esc(i.r||"")+"</td></tr>").join("");
+ const v=k=>c?esc(c[k]||""):"&nbsp;";
+ const info='<table class="bt" style="margin-bottom:10px"><tr><th style="width:15%">Date</th><td>'+v("date")+'</td><th style="width:15%">Project</th><td>'+v("proj")+"</td></tr><tr><th>Tower</th><td>"+v("tower")+"</td><th>Floor</th><td>"+v("floor")+"</td></tr></table>";
+ const st=c?"<p><b>Status:</b> "+(ST[c.status]||"Pending")+(c.reviewedBy?" by "+esc(c.reviewedBy):"")+(c.reviewNote?" - "+esc(c.reviewNote):"")+"</p>":"";
+ return '<div class="pa4">'+brandHtml()+"<h2>"+esc(K.title)+"</h2>"+info+'<table class="bt"><tr><th style="width:5%">Sl</th><th>Check point</th><th style="width:22%">Result</th><th>Remarks</th></tr>'+rows+"</table><p><b>General remarks:</b> "+(c?esc(c.remarks||""):"<br><br>")+"</p>"+st+'<div class="sig"><div>Prepared by<br><small>'+(c?esc(c.createdByName||""):"&nbsp;")+"</small></div><div>Checked by</div><div>Approved by<br><small>("+esc(K.who)+")</small></div></div></div>";
+}
+function obsFiltered(kind){
+ const fs=$("obfs").value,fv=$("obfv").value,q=nk($("obq").value);
+ return obsL.filter(o=>o.kind===kind&&(fs==="All"||(fs==="Overdue"?overdue(o):o.status===fs))&&(fv==="All"||o.sev===fv)&&(!q||nk([o.proj,o.loc,o.cat,o.desc,o.tower,o.floor].join(" ")).includes(q)));
+}
+function obsReportHtml(kind,L){
+ const T=(kind==="safety"?"Safety":"Quality")+" observation report";
+ const cnt=s=>L.filter(o=>o.status===s).length;
+ const rows=L.map((o,n)=>"<tr><td>"+(n+1)+"</td><td>"+esc(o.date)+'</td><td style="text-align:left">'+esc(o.proj)+" "+esc(o.tower||"")+" / "+esc(o.floor||"")+"<br>"+esc(o.loc||"")+"</td><td>"+esc(o.cat||"")+"</td><td>"+esc(o.sev||"")+'</td><td style="text-align:left">'+esc(o.desc)+(o.rectNote?"<br><b>Action:</b> "+esc(o.rectNote):"")+"</td><td>"+esc(o.who||"")+"</td><td>"+esc(o.tdate||"")+(overdue(o)?'<br><b style="color:#c0392b">OVERDUE</b>':"")+"</td><td>"+esc(o.status)+"</td><td>"+(o.photoBefore?'<img alt="" src="'+o.photoBefore+'">':"")+(o.photoAfter?'<img alt="" src="'+o.photoAfter+'">':"")+"</td></tr>").join("");
+ return '<div class="pa4">'+brandHtml()+"<h2>"+T+"</h2><p>Date: "+today()+" | Total "+L.length+" | Open "+cnt("Open")+" | Rectified "+cnt("Rectified")+" | Closed "+cnt("Closed")+" | Overdue "+L.filter(overdue).length+'</p><table class="bt"><tr><th>Sl</th><th>Date</th><th>Location</th><th>Category</th><th>Severity</th><th>Observation</th><th>Responsible</th><th>Target</th><th>Status</th><th>Photos</th></tr>'+rows+'</table><div class="sig"><div>Prepared by</div><div>Checked by</div><div>Approved by</div></div></div>';
+}
+$("cpr").onclick=()=>{if(curC)printDoc(ckPrintHtml(curC.type,curC),false,()=>openCk(curC.id))};
+$("dblank").onclick=()=>printDoc(ckPrintHtml(curDept,null),false,()=>openDept(curDept));
+$("obpdf").onclick=()=>{const L=obsFiltered(curDept);if(!L.length){err("obm","No observations to print.");return}$("obm").textContent="";printDoc(obsReportHtml(curDept,L),true,()=>openDept(curDept))};
+$("obxl").onclick=()=>{
+ const L=obsFiltered(curDept);if(!L.length){err("obm","No observations to download.");return}
+ const head=["Date","Project","Tower","Floor","Location","Category","Severity","Observation","Responsible","Target date","Status","Overdue (days)","Action taken","Rectified on","Rectified by","Verified by","Verification note","Raised by"];
+ const rows=L.map(o=>[o.date,o.proj,o.tower||"",o.floor||"",o.loc||"",o.cat||"",o.sev||"",o.desc||"",o.who||"",o.tdate||"",o.status,overdue(o)?lateDays(o):"",o.rectNote||"",o.rectDate||"",o.rectBy||"",o.closedBy||"",o.closeNote||"",o.createdByName||""]);
+ saveAoa([[co.name||"Company name"],[(curDept==="safety"?"Safety":"Quality")+" observation report"],["Generated",today()],[],head,...rows],(curDept==="safety"?"Safety":"Quality")+"_observations_"+today());
+ $("obm").style.color="";$("obm").textContent=L.length+" observation(s) downloaded.";
+};
+$("oprn").onclick=()=>{
+ const o=obsL.find(x=>x.id===ob.id);if(!o)return;
+ const T=(o.kind==="safety"?"Safety":"Quality")+" observation";
+ printDoc('<div class="pa4">'+brandHtml()+"<h2>"+T+"</h2>"+$("of").innerHTML+'<div class="sig"><div>Raised by<br><small>'+esc(o.createdByName||"")+"</small></div><div>Rectified by</div><div>Verified by</div></div></div>",false,()=>openObs(null,o.id));
+};
+const OC={safety:["PPE","Housekeeping","Edge protection / railing","Scaffold / platform","Electrical","Fire safety","Lifting / crane","Excavation","Material storage","Work at height","Other"],quality:["Reinforcement","Formwork","Concrete / pouring","Cover / spacers","Alignment / level","Finishing","Material quality","Workmanship","Documentation","Other"]};
+const canClose=k=>me&&(me.role==="admin"||(k==="safety"&&me.role==="safety")||(k==="quality"&&me.role==="quality"));
+async function makePhoto(file){for(const [w,q] of [[800,0.62],[640,0.55],[480,0.5]]){const d=await fitPic(file,w,q);if(d.length<200000)return d}throw new Error("big")}
+function renderObs(kind){
+ const all=obsL.filter(o=>o.kind===kind);
+ const fs=$("obfs").value,fv=$("obfv").value,q=nk($("obq").value);
+ const L=all.filter(o=>(fs==="All"||(fs==="Overdue"?overdue(o):o.status===fs))&&(fv==="All"||o.sev===fv)&&(!q||nk([o.proj,o.loc,o.cat,o.desc,o.tower,o.floor].join(" ")).includes(q)));
+ $("obsbox").style.display="block";
+ $("obh").textContent=(kind==="safety"?"🦺 Safety":"✅ Quality")+" observations";
+ $("obnew").textContent="+ New "+kind+" observation";
+ $("dcards").insertAdjacentHTML("beforeend",'<div class="cd"><b>'+all.filter(o=>o.status==="Open").length+'</b><span>Open observations</span></div><div class="cd"><b>'+all.filter(o=>o.status==="Rectified").length+'</b><span>Rectified, to verify</span></div><div class="cd"><b>'+all.filter(overdue).length+'</b><span>Overdue</span></div>');
+ $("oblist").innerHTML=L.length?L.map(o=>'<div class="item" tabindex="0" data-k="o" data-id="'+esc(o.id)+'"><b>'+(o.photoBefore?"📷 ":"")+esc(o.cat||"")+" - "+esc(o.proj)+" "+esc(o.tower||"")+" / "+esc(o.floor||"")+"</b><span>"+esc(o.date)+" | "+esc(o.sev||"")+" | "+esc(o.loc||"")+(overdue(o)?' | <b style="color:#c0392b">OVERDUE '+lateDays(o)+"d</b>":"")+'</span> <i class="badge st-'+(o.status==="Closed"?"approved":o.status==="Rectified"?"submitted":"rejected")+'">'+esc(o.status)+"</i></div>").join(""):'<div class="empty">No observations match.</div>';
+ bindItems("#oblist .item");
+}
+function openObs(kind,id){
+ const o=id?obsL.find(x=>x.id===id):null;
+ ob={kind:o?o.kind:kind,id:o?o.id:null,photo:"",after:""};curDept=ob.kind;
+ const K=ob.kind==="safety"?"safety":"quality";
+ $("ot").textContent=o?(K+" observation"):("New "+K+" observation");
+ $("om").textContent="";$("om").style.color="";
+ $("orect").style.display="none";$("oclose").style.display="none";
+ $("osave").style.display=o?"none":"block";$("oprn").style.display=o?"block":"none";
+ $("odel").style.display=(o&&me.role==="admin")?"block":"none";$("odel").textContent="Delete this observation";$("odel").dataset.ask="0";
+ if(!o){
+  $("of").innerHTML='<label for="of_date">Date</label><input type="date" id="of_date" value="'+today()+'">'
+  +'<label for="of_proj">Project *</label><input id="of_proj" list="projdl" value="'+esc($("proj").value)+'">'
+  +'<div class="row"><div><label for="of_tower">Tower</label><input id="of_tower"></div><div><label for="of_floor">Floor</label><input id="of_floor"></div></div>'
+  +'<label for="of_loc">Exact location</label><input id="of_loc" placeholder="e.g. east staircase, near lift core">'
+  +'<label for="of_cat">Category</label><select id="of_cat">'+OC[K].map(c=>"<option>"+c+"</option>").join("")+"</select>"
+  +'<label for="of_sev">Severity</label><select id="of_sev"><option>Low</option><option selected>Medium</option><option>High</option></select>'
+  +'<label for="of_desc">Observation (what is the problem) *</label><textarea id="of_desc"></textarea>'
+  +'<label for="of_who">Responsible person or contractor</label><input id="of_who">'
+  +'<label for="of_tdate">Target date to fix</label><input type="date" id="of_tdate">'
+  +'<label for="of_photo">Photo (optional)</label><input type="file" id="of_photo" accept="image/*"><img id="of_prev" alt="" style="display:none;width:100%;border-radius:8px;margin-top:8px">';
+ }else{
+  const rows=[["Date",o.date],["Project",o.proj],["Tower / Floor",(o.tower||"")+" / "+(o.floor||"")],["Location",o.loc],["Category",o.cat],["Severity",o.sev],["Observation",o.desc],["Responsible",o.who],["Target date",o.tdate],["Raised by",o.createdByName]];
+  let h='<table class="bt">'+rows.map(r=>'<tr><th style="text-align:left">'+r[0]+'</th><td style="text-align:left">'+esc(r[1]||"")+"</td></tr>").join("")+"</table>";
+  if(o.photoBefore)h+='<p><b>Photo (before)</b></p><img alt="" src="'+o.photoBefore+'" style="width:100%;border-radius:8px">';
+  h+="<p><b>Status:</b> "+esc(o.status)+"</p>";if(overdue(o))h+='<p style="color:#c0392b"><b>⚠ Overdue by '+lateDays(o)+" days</b></p>";
+  if(o.rectNote)h+="<p><b>Rectified:</b> "+esc(o.rectNote)+" ("+esc(o.rectDate||"")+(o.rectBy?" by "+esc(o.rectBy):"")+")</p>";
+  if(o.photoAfter)h+='<p><b>Photo (after)</b></p><img alt="" src="'+o.photoAfter+'" style="width:100%;border-radius:8px">';
+  if(o.closedBy||o.closeNote)h+="<p><b>Verification:</b> "+esc(o.closedBy||"")+(o.closeNote?" - "+esc(o.closeNote):"")+"</p>";
+  $("of").innerHTML=h;
+  $("oact").value="";$("odate2").value=today();$("opa").value="";$("opaprev").style.display="none";$("ocn").value="";
+  $("orect").style.display=o.status==="Open"?"block":"none";
+  $("oclose").style.display=(o.status!=="Open"&&canClose(o.kind))?"block":"none";
+  $("ocbtn").style.display=o.status==="Rectified"?"block":"none";
+ }
+ show("s-obs");
+}
+async function obsPatch(o,patch,msg){
+ try{
+  await Promise.race([updateDoc(doc(db,"observations",o.id),{...patch,updatedAt:serverTimestamp()}),new Promise(res=>setTimeout(res,4000))]);
+  Object.assign(o,patch);openObs(null,o.id);$("om").style.color="";$("om").textContent=msg;
+ }catch(e){err("om","Not saved. You may not have access.")}
+}
+$("of").addEventListener("change",async e=>{
+ if(e.target.id!=="of_photo")return;const f=e.target.files[0];if(!f)return;
+ try{ob.photo=await makePhoto(f);$("of_prev").src=ob.photo;$("of_prev").style.display="block";$("om").textContent=""}catch(x){err("om","Could not read this photo. Try another one.")}
+});
+$("opa").onchange=async()=>{
+ const f=$("opa").files[0];if(!f)return;
+ try{ob.after=await makePhoto(f);$("opaprev").src=ob.after;$("opaprev").style.display="block";$("om").textContent=""}catch(x){err("om","Could not read this photo. Try another one.")}
+};
+$("osave").onclick=async()=>{
+ const g=i=>$("of_"+i).value.trim();
+ if(!g("proj")||!g("desc")){err("om","Fill in the project and the observation.");return}
+ if(!okProj(g("proj"))){err("om",projMsg());return}
+ const data={kind:ob.kind,date:g("date"),proj:g("proj"),tower:g("tower"),floor:g("floor"),loc:g("loc"),cat:g("cat"),sev:g("sev"),desc:g("desc"),who:g("who"),tdate:g("tdate"),photoBefore:ob.photo||"",status:"Open",createdBy:me.uid,createdByName:me.name||"",createdAt:serverTimestamp(),updatedAt:serverTimestamp()};
+ $("om").style.color="";$("om").textContent="Saving...";
+ try{
+  await Promise.race([setDoc(doc(collection(db,"observations")),data),new Promise(res=>setTimeout(res,4000))]);
+  $("om").textContent=navigator.onLine?"Observation saved.":"Saved on this phone. It will upload when the network is back.";
+  const k=ob.kind;setTimeout(()=>openDept(k),900);
+ }catch(e){err("om","Not saved. You may not have access.")}
+};
+$("orbtn").onclick=()=>{
+ const o=obsL.find(x=>x.id===ob.id);if(!o)return;
+ const note=$("oact").value.trim();if(!note){err("om","Write the action taken.");return}
+ const patch={status:"Rectified",rectNote:note,rectDate:$("odate2").value||today(),rectBy:me.name||""};
+ if(ob.after)patch.photoAfter=ob.after;
+ obsPatch(o,patch,"Marked as rectified. It now waits for verification.");
+};
+$("ocbtn").onclick=()=>{const o=obsL.find(x=>x.id===ob.id);if(o)obsPatch(o,{status:"Closed",closedBy:me.name||"",closeNote:$("ocn").value.trim()},"Observation closed.")};
+$("oreo").onclick=()=>{const o=obsL.find(x=>x.id===ob.id);if(o)obsPatch(o,{status:"Open",closedBy:me.name||"",closeNote:$("ocn").value.trim()},"Observation reopened.")};
+$("odel").onclick=async()=>{
+ if(!ob.id)return;
+ if($("odel").dataset.ask!=="1"){$("odel").dataset.ask="1";$("odel").textContent="Tap again to delete";return}
+ try{await deleteDoc(doc(db,"observations",ob.id));openDept(ob.kind)}catch(e){err("om","Only the admin can delete.")}
+};
+$("oback").onclick=()=>openDept(ob.kind);
+$("obnew").onclick=()=>openObs(curDept,null);
+["obfs","obfv"].forEach(i=>$(i).onchange=()=>renderDept());
+$("obq").oninput=()=>renderDept();
+function closeSide(){$("side").classList.remove("open");$("scrim").classList.remove("open")}
+function openDept(t){if(curDept!==t){$("dfs").value="All";$("obfs").value="All";$("obfv").value="All";$("obq").value=""}curDept=t;show("s-dept")}
+function bindItems(sel){document.querySelectorAll(sel).forEach(n=>{const go=()=>n.dataset.k==="r"?openRep(n.dataset.id):n.dataset.k==="b"?openBbs(n.dataset.id):n.dataset.k==="m"?openMod(n.dataset.t,n.dataset.id):n.dataset.k==="o"?openObs(null,n.dataset.id):n.dataset.k==="bl"?openBill(n.dataset.id):openCk(n.dataset.id);n.onclick=go;n.onkeydown=e=>{if(e.key==="Enter")go()}})}
+function renderDept(){
+ if(!me)return;
+ const t=curDept,cd=(n,l)=>'<div class="cd"><b>'+n+'</b><span>'+l+'</span></div>';
+ $("dph").style.display="";$("dph").textContent="Needs your approval";$("dlh").textContent="All records";$("dsearch").style.display="none";$("dnew").style.display="block";$("obsbox").style.display="none";$("dblank").style.display="none";$("dfs").style.display="none";$("dsum").innerHTML="";
+ if(MOD[t]){renderMod(t,cd);return}
+ if(t==="bills"){renderBills(cd);return}
+ if(t==="bbs"){
+  $("dt").textContent="📐 BBS schedules";
+  $("dcards").innerHTML=cd(bbsL.length,"Schedules")+cd(Math.round(bbsL.reduce((a,b)=>a+(b.totalKg||0),0)),"Steel in BBS (kg)");
+  $("dnew").textContent="+ New BBS schedule";
+  $("dpend").innerHTML='<div class="empty">BBS schedules need no approval yet.</div>';
+  $("dlist").innerHTML=bbsL.length?bbsL.map(b=>'<div class="item" tabindex="0" data-k="b" data-id="'+esc(b.id)+'"><b>BBS - '+esc((b.info||{}).proj||"Project")+" "+esc((b.info||{}).loc||"")+'</b><span>'+esc((b.info||{}).date||"")+" | "+(b.rows||[]).length+" bars | "+(b.totalKg||0).toFixed(1)+" kg</span></div>").join(""):'<div class="empty">No BBS schedules yet.</div>';
+ }else{
+  const L=cks.filter(c=>c.type===t),pend=L.filter(c=>c.status==="submitted"&&canApprove(t));
+  const cnt=s=>L.filter(c=>(c.status||"submitted")===s).length;
+  const bad=L.reduce((a,c)=>a+(c.items||[]).filter(i=>i.v==="no").length,0);
+  $("dt").textContent=CK[t].icon+" "+CK[t].title+"s";
+  $("dcards").innerHTML=cd(L.length,"Total")+cd(cnt("submitted"),"Pending")+cd(cnt("approved"),"Approved")+cd(cnt("rejected"),"Rejected")+(me.role==="admin"?cd(bad,"Not OK points"):"");
+  $("dnew").textContent="+ New "+CK[t].title.toLowerCase();$("dblank").style.display="block";
+  $("dpend").innerHTML=pend.length?pend.map(ckRow).join(""):'<div class="empty">Nothing is waiting for your approval.</div>';
+  $("dfs").style.display="block";
+  const fsv=$("dfs").value,sm2={Pending:"submitted",Approved:"approved",Rejected:"rejected"},L2=L.filter(c=>fsv==="All"||(c.status||"submitted")===sm2[fsv]);
+  $("dlist").innerHTML=L2.length?L2.map(ckRow).join(""):'<div class="empty">No records match this filter.</div>';
+  if(t==="safety"||t==="quality")renderObs(t);
+ }
+ bindItems("#dpend .item,#dlist .item");
+}
+function go(k){
+ closeSide();
+ if(k==="dash")show("s-dash");
+ else if(k==="dpr")show("s-list");
+ else if(k==="set")$("bset").click();
+ else if(k==="team")openTeam();
+ else if(k==="log")show("s-log");
+ else if(k==="files"){fType="all";show("s-files")}
+ else if(k==="help")show("s-help");
+ else if(k==="pw"){$("pw1").value="";$("pw2").value="";$("pwm").textContent="";show("s-pw")}
+ else if(k==="out")signOut(auth);
+ else openDept(k);
+}
+document.querySelectorAll(".sb").forEach(b=>b.onclick=()=>go(b.dataset.go));
+$("hb").onclick=()=>{$("side").classList.add("open");$("scrim").classList.add("open")};
+$("scrim").onclick=closeSide;
+$("dnew").onclick=()=>MOD[curDept]?openMod(curDept):curDept==="bills"?openBillForm(null):curDept==="bbs"?newBbs():openChk(curDept);
+$("bq").onclick=()=>openChk("quality");
+$("bnr").onclick=()=>show("s-new");
+$("citems").addEventListener("change",e=>{const x=e.target;if(x.tagName!=="SELECT")return;const r=document.querySelector('#citems .cr[data-i="'+x.dataset.i+'"]');x.style.borderColor=x.value==="no"?"#c0392b":"";r.placeholder=x.value==="no"?"Required: write the problem here":"Remark or problem at this point (1-2 lines, optional)";if(x.value==="no")r.focus()});
+$("del").onclick=async()=>{
+ if(!cur)return;
+ if($("del").dataset.ask!=="1"){$("del").dataset.ask="1";$("del").textContent="Tap again to delete";return}
+ $("del").dataset.ask="0";$("del").textContent="Delete this report";
+ try{await deleteDoc(doc(db,"reports",cur.id));cur=null;show("s-list")}catch(e){$("m2").textContent="Only the admin can delete reports."}
+};
+</script>
+</body>
+</html>
